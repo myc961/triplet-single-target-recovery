@@ -14,18 +14,20 @@
 
 两套数据各选 4 个三靶组合，每组轮流还原 3 个靶点，再比较零测和少测两种预算。**每个方法有 48 次测试，十个方法共 480 次，另有 264 次基线评分。** 其中 458 次新训、5 次续训、17 次复用与本次划分匹配的既有训练记录。全部分数都已从逐基因效应向量复算。[十个方法和全部基线的四张表](results/README.md) · [逐靶结果 CSV](results/per_target.csv) · [汇总 CSV](results/summary.csv) · [发布前核验范围](VERIFICATION.md)
 
+点击下表的方法名，可直接查看它与 GSE90063、GSE211862 分别结合时改了哪些输入或训练步骤、为什么这样改，以及对应的代码。
+
 | 全部 2,000 个评估基因的平均 ATE-Pearson ↑ | GSE90063 零测 | GSE90063 少测 | GSE211862 零测 | GSE211862 少测 |
 |---|---:|---:|---:|---:|
-| PerturBench LatentAdditive | 0.6797 | 0.7049 | 0.6381 | 0.7389 |
-| scLAMBDA | 0.6677 | 0.6977 | 0.6345 | 0.6679 |
-| CRADLE-VAE | 0.5589 | 0.5838 | 0.5850 | 0.6694 |
-| Janossy Pooling | 0.5564 | 0.5879 | 0.6351 | 0.7119 |
-| Set Transformer | 0.5077 | 0.5607 | 0.6185 | 0.7123 |
-| Scouter | 0.4369 | 0.4721 | 0.4977 | 0.5509 |
-| SAMS-VAE | 0.2928 | 0.3357 | 0.5588 | 0.5773 |
-| scDisInFact | 0.2491 | 0.2971 | 0.5596 | 0.6200 |
-| NAM | 0.1606 | 0.2290 | 0.5819 | 0.6802 |
-| CellCap | 0.0797 | 0.0691 | 0.5744 | 0.6033 |
+| [PerturBench LatentAdditive](training/ADAPTATIONS.md#perturbench-latentadditive) | 0.6797 | 0.7049 | 0.6381 | 0.7389 |
+| [scLAMBDA](training/ADAPTATIONS.md#sclambda) | 0.6677 | 0.6977 | 0.6345 | 0.6679 |
+| [CRADLE-VAE](training/ADAPTATIONS.md#cradle-vae) | 0.5589 | 0.5838 | 0.5850 | 0.6694 |
+| [Janossy Pooling](training/ADAPTATIONS.md#janossy-pooling) | 0.5564 | 0.5879 | 0.6351 | 0.7119 |
+| [Set Transformer](training/ADAPTATIONS.md#set-transformer) | 0.5077 | 0.5607 | 0.6185 | 0.7123 |
+| [Scouter](training/ADAPTATIONS.md#scouter) | 0.4369 | 0.4721 | 0.4977 | 0.5509 |
+| [SAMS-VAE](training/ADAPTATIONS.md#sams-vae) | 0.2928 | 0.3357 | 0.5588 | 0.5773 |
+| [scDisInFact](training/ADAPTATIONS.md#scdisinfact) | 0.2491 | 0.2971 | 0.5596 | 0.6200 |
+| [NAM](training/ADAPTATIONS.md#nam) | 0.1606 | 0.2290 | 0.5819 | 0.6802 |
+| [CellCap](training/ADAPTATIONS.md#cellcap) | 0.0797 | 0.0691 | 0.5744 | 0.6033 |
 | 该列最高的简单基线 | 0.6321 | 0.6514 | 0.5584 | 0.7124 |
 | 对应基线 | 训练条件均值 | 训练条件均值 | 双靶减搭档 | 可见单靶均值 |
 
