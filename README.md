@@ -10,6 +10,8 @@
 
 ## 结果一览
 
+**逐组读结果**　[八个三靶组合的逐靶明细](results/triplets/README.md)列出每个方法和基线在 A、B、C 上分别得到的四项分数，紧接着列出三靶平均。只看组间差异时，可以打开[各组三靶均值表](results/panel_means.md)或下载[原始精度 CSV](results/panel_means.csv)。两个数据集分别编号，零测与少测分别评分。
+
 两套数据各选 4 个三靶组合，每组轮流还原 3 个靶点，再比较零测和少测两种预算。**每个方法有 48 次测试，十个方法共 480 次，另有 264 次基线评分。** 其中 458 次新训、5 次续训、17 次复用与本次划分匹配的既有训练记录。全部分数都已从逐基因效应向量复算。[十个方法和全部基线的四张表](results/README.md) · [逐靶结果 CSV](results/per_target.csv) · [汇总 CSV](results/summary.csv) · [发布前核验范围](VERIFICATION.md)
 
 | 全部 2,000 个评估基因的平均 ATE-Pearson ↑ | GSE90063 零测 | GSE90063 少测 | GSE211862 零测 | GSE211862 少测 |
@@ -39,7 +41,9 @@ ATE 是相对匹配对照的平均表达变化。全基因 Pearson 衡量预测�
 | 看任务图、三种方法的原理和三张结果图 | [中文图解](gallery/README.md) · [五图 PDF](gallery/figures/five_figures.pdf) |
 | 单独查看 SAMS-VAE 的机制、训练损失和还原案例 | [中英文主图与两份图集](sams-vae/README.md) |
 | 跟着一轮真实实验，读懂验证分数和测试分数 | [Myod1 零测示例](gallery/docs/myod1-example.md) |
-| 查任一轮的训练与验证日志、选中的检查点并画图 | [480 轮实验的记录](learning-curves/README.md) |
+| 直接查看任意一次训练的损失、验证曲线和选中的检查点 | [十种方法共 480 张图](learning-curves/README.md) · [同一 Myod1 零测折的十页 PDF](learning-curves/myod1-zero-ten-methods.pdf) |
+| 判断训练末段是否趋稳、为什么保留这个检查点 | [选点依据、停训原因及逐次核验](learning-curves/selection/README.md) |
+| 查看每种方法实际改了什么、为什么要改，以及怎样从组合预测单靶 | [十法适配对照说明](training/ADAPTATIONS.md) |
 | 从发布的预测向量重新计算分数 | [指标复算脚本](results/verify_scores.py) |
 | 从 GEO 输入恢复三靶子集、固定细胞划分和评估基因 | [数据与划分](protocol/README.md) |
 | 重新训练单个方法、选择预算和数据集 | [十种方法的训练入口与上游依赖](training/README.md) |
