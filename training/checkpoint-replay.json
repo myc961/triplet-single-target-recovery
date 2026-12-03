@@ -1,0 +1,65 @@
+{
+  "panel": 1,
+  "dataset": "GSE211862",
+  "target": "Myod1",
+  "budget": "zero",
+  "fitting_cells": 2801,
+  "validation_cells": 597,
+  "visible_target_singles": 0,
+  "evaluation_genes": 2000,
+  "retrained": false,
+  "scope": "Original validation-selected weights loaded locally; repository data-preparation output supplied to the released adapters. Compare single-target prediction against the archived full vector.",
+  "weights": "Original checkpoints not distributed in this release",
+  "methods": {
+    "CRADLE-VAE": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "4112612065c2bed8bd303c42abedceb7b4ff390f367b13946d7ea27a37262411",
+      "ate_pearson": 0.9084867317842
+    },
+    "CellCap": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "e7b04fb0011d4c39800fab641da89bc1cf54df5d21b52577b7d0f2487a17a989",
+      "ate_pearson": 0.9156330654780653
+    },
+    "JanossyPooling": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "7e7dccbe51bc7ac0691d8307587095c1f04aa09f9dd54eddef1cbd6e22fbcf4b",
+      "ate_pearson": 0.9473097226035901
+    },
+    "LatentAdditive": {
+      "max_absolute_prediction_difference": 2.254549258395855e-08,
+      "reference_prediction_sha256": "af688e2c0c2bfdbacd97006338811f765c6fbda2347e582665dfe6c76e31eba8",
+      "ate_pearson": 0.939921315130702
+    },
+    "NAM": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "8df0eabaac08247a3aae83d890a67f57113b23482f4447a34f0e8035c8794c45",
+      "ate_pearson": 0.9294788298538702
+    },
+    "SAMS-VAE": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "48608997afe1d9da6988c03bc5d3bda0f505f56e78f6b8a7a51b88d6b2474224",
+      "ate_pearson": 0.8379542930461249
+    },
+    "Scouter": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "87244aafadb139a95f8398914627db441837a9e498e0f2d965b7778280f56174",
+      "ate_pearson": 0.926557084218568
+    },
+    "SetTransformer": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "9fdfc264653e73111a7a10eba054d89c3de14554c8550ac9291bde56cd3e445f",
+      "ate_pearson": 0.9411117791850747
+    },
+    "scDisInFact": {
+      "max_absolute_prediction_difference": 0.0,
+      "reference_prediction_sha256": "476c9f5ff76515c8962a62c253fccb44f3f2a21520210cff685cf01044fa16bb",
+      "ate_pearson": 0.8468963422203922
+    },
+    "scLAMBDA": {
+      "max_absolute_prediction_difference": 4.292010036266447e-08,
+      "reference_prediction_sha256": "0235bff428054953f67c7434fb77926440d064362be723cb03872dfade1a14db",
+      "ate_pearson": 0.9535555642679879
+    }
+  }
+}

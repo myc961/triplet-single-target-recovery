@@ -1,0 +1,851 @@
+method,epoch,train_loss,val_metric,val_metric_name,best_epoch,x_unit
+LatentAdditive,1,4233.665498057335,3423.8397104336786,Validation reconstruction loss,168,epoch
+LatentAdditive,2,3022.212583989256,2501.8642856208126,Validation reconstruction loss,168,epoch
+LatentAdditive,3,2319.8908883162544,2015.8079799223985,Validation reconstruction loss,168,epoch
+LatentAdditive,4,1951.7602604433964,1762.4109379498404,Validation reconstruction loss,168,epoch
+LatentAdditive,5,1758.3266468640525,1624.8910693195796,Validation reconstruction loss,168,epoch
+LatentAdditive,6,1649.670955441416,1548.3060333405308,Validation reconstruction loss,168,epoch
+LatentAdditive,7,1587.0411365622072,1503.1505059477072,Validation reconstruction loss,168,epoch
+LatentAdditive,8,1550.5791132857823,1475.819259464641,Validation reconstruction loss,168,epoch
+LatentAdditive,9,1527.0527335469615,1459.8436401980607,Validation reconstruction loss,168,epoch
+LatentAdditive,10,1511.5529293562845,1449.7991548726707,Validation reconstruction loss,168,epoch
+LatentAdditive,11,1504.0691781743685,1443.4997750798261,Validation reconstruction loss,168,epoch
+LatentAdditive,12,1497.0081272853863,1439.23980845798,Validation reconstruction loss,168,epoch
+LatentAdditive,13,1493.5272042908782,1436.1772583621232,Validation reconstruction loss,168,epoch
+LatentAdditive,14,1489.853494488227,1433.6893629524577,Validation reconstruction loss,168,epoch
+LatentAdditive,15,1487.3598002195783,1431.2927152036223,Validation reconstruction loss,168,epoch
+LatentAdditive,16,1484.6224687733595,1428.5090448580795,Validation reconstruction loss,168,epoch
+LatentAdditive,17,1480.4493372030915,1424.9588571928655,Validation reconstruction loss,168,epoch
+LatentAdditive,18,1475.628806449566,1421.1448612692368,Validation reconstruction loss,168,epoch
+LatentAdditive,19,1470.5228881618032,1416.6888536105005,Validation reconstruction loss,168,epoch
+LatentAdditive,20,1464.9473751875726,1412.2383393202995,Validation reconstruction loss,168,epoch
+LatentAdditive,21,1460.633738987959,1408.1893300323231,Validation reconstruction loss,168,epoch
+LatentAdditive,22,1455.3964102873415,1404.4273859532036,Validation reconstruction loss,168,epoch
+LatentAdditive,23,1452.2331776126969,1402.1405808338568,Validation reconstruction loss,168,epoch
+LatentAdditive,24,1447.604144542058,1400.2886903593487,Validation reconstruction loss,168,epoch
+LatentAdditive,25,1445.8230361366477,1398.0927229326974,Validation reconstruction loss,168,epoch
+LatentAdditive,26,1443.5896116377241,1396.471937936754,Validation reconstruction loss,168,epoch
+LatentAdditive,27,1441.3508326494025,1395.232906680211,Validation reconstruction loss,168,epoch
+LatentAdditive,28,1439.7851316267488,1393.8984681709328,Validation reconstruction loss,168,epoch
+LatentAdditive,29,1436.9634896455088,1392.6185711680146,Validation reconstruction loss,168,epoch
+LatentAdditive,30,1434.6093558679518,1389.6960187493457,Validation reconstruction loss,168,epoch
+LatentAdditive,31,1431.4086677853613,1387.4773562637406,Validation reconstruction loss,168,epoch
+LatentAdditive,32,1428.6780965329067,1384.9019307147719,Validation reconstruction loss,168,epoch
+LatentAdditive,33,1427.3078554011124,1383.786086806101,Validation reconstruction loss,168,epoch
+LatentAdditive,34,1423.3992637517154,1382.8710138011018,Validation reconstruction loss,168,epoch
+LatentAdditive,35,1422.3391818421435,1382.0529907839982,Validation reconstruction loss,168,epoch
+LatentAdditive,36,1420.5899869570856,1381.9245360101288,Validation reconstruction loss,168,epoch
+LatentAdditive,37,1420.839323175247,1380.8752275783213,Validation reconstruction loss,168,epoch
+LatentAdditive,38,1419.1357755705274,1380.799121952536,Validation reconstruction loss,168,epoch
+LatentAdditive,39,1417.3932184166927,1380.290596660058,Validation reconstruction loss,168,epoch
+LatentAdditive,40,1417.2268323098197,1379.47108651166,Validation reconstruction loss,168,epoch
+LatentAdditive,41,1416.6575949524863,1379.6003444550224,Validation reconstruction loss,168,epoch
+LatentAdditive,42,1414.8235987670419,1379.8960809499974,Validation reconstruction loss,168,epoch
+LatentAdditive,43,1414.9846537875005,1379.528078012131,Validation reconstruction loss,168,epoch
+LatentAdditive,44,1413.9566080787274,1379.2686019207365,Validation reconstruction loss,168,epoch
+LatentAdditive,45,1413.4105530547824,1379.0742727308418,Validation reconstruction loss,168,epoch
+LatentAdditive,46,1413.6372506122254,1379.2762796731051,Validation reconstruction loss,168,epoch
+LatentAdditive,47,1411.8767085921463,1379.0264908935956,Validation reconstruction loss,168,epoch
+LatentAdditive,48,1411.9641572188923,1379.5132629292295,Validation reconstruction loss,168,epoch
+LatentAdditive,49,1411.9735229012797,1378.7371423360291,Validation reconstruction loss,168,epoch
+LatentAdditive,50,1410.6526034054523,1378.6507731937684,Validation reconstruction loss,168,epoch
+LatentAdditive,51,1410.8028292507838,1378.5434919961133,Validation reconstruction loss,168,epoch
+LatentAdditive,52,1409.2906444022503,1378.7901774906434,Validation reconstruction loss,168,epoch
+LatentAdditive,53,1410.8259850869388,1379.519365626963,Validation reconstruction loss,168,epoch
+LatentAdditive,54,1408.9167795559204,1378.6554312905673,Validation reconstruction loss,168,epoch
+LatentAdditive,55,1409.1523601364468,1378.771004886084,Validation reconstruction loss,168,epoch
+LatentAdditive,56,1409.0376807215894,1379.3814345572262,Validation reconstruction loss,168,epoch
+LatentAdditive,57,1407.8352919785902,1378.6244379040384,Validation reconstruction loss,168,epoch
+LatentAdditive,58,1408.447324546479,1378.4081509844143,Validation reconstruction loss,168,epoch
+LatentAdditive,59,1408.666997591541,1378.7775625359873,Validation reconstruction loss,168,epoch
+LatentAdditive,60,1407.5853557811383,1378.8523613755626,Validation reconstruction loss,168,epoch
+LatentAdditive,61,1406.9147669864697,1379.1964912861836,Validation reconstruction loss,168,epoch
+LatentAdditive,62,1406.1451636535362,1378.3666996276959,Validation reconstruction loss,168,epoch
+LatentAdditive,63,1407.4385334792541,1378.7445626570352,Validation reconstruction loss,168,epoch
+LatentAdditive,64,1406.9387841134444,1378.7717972185144,Validation reconstruction loss,168,epoch
+LatentAdditive,65,1405.298610612351,1378.8704392322943,Validation reconstruction loss,168,epoch
+LatentAdditive,66,1405.2480935938058,1378.757373905661,Validation reconstruction loss,168,epoch
+LatentAdditive,67,1405.0607363650818,1378.8296256265048,Validation reconstruction loss,168,epoch
+LatentAdditive,68,1403.7742737753397,1378.4042604788265,Validation reconstruction loss,168,epoch
+LatentAdditive,69,1403.962243578256,1378.4800628713228,Validation reconstruction loss,168,epoch
+LatentAdditive,70,1405.2341609738291,1379.016783338895,Validation reconstruction loss,168,epoch
+LatentAdditive,71,1403.237192727974,1378.5348100774052,Validation reconstruction loss,168,epoch
+LatentAdditive,72,1404.0780713954,1378.5372764293472,Validation reconstruction loss,168,epoch
+LatentAdditive,73,1404.4151383399624,1378.722944965714,Validation reconstruction loss,168,epoch
+LatentAdditive,74,1403.7898759824895,1378.742873915476,Validation reconstruction loss,168,epoch
+LatentAdditive,75,1403.9398823104473,1378.6386716705272,Validation reconstruction loss,168,epoch
+LatentAdditive,76,1403.6330930307395,1378.7921850054308,Validation reconstruction loss,168,epoch
+LatentAdditive,77,1403.2262806618312,1378.7123724907087,Validation reconstruction loss,168,epoch
+LatentAdditive,78,1403.0565769096138,1378.90551226183,Validation reconstruction loss,168,epoch
+LatentAdditive,79,1402.7485338488207,1378.6314210620158,Validation reconstruction loss,168,epoch
+LatentAdditive,80,1401.9379085280648,1378.1099708339877,Validation reconstruction loss,168,epoch
+LatentAdditive,81,1401.8071712233773,1378.6124643808234,Validation reconstruction loss,168,epoch
+LatentAdditive,82,1401.5115069900398,1378.7260868960689,Validation reconstruction loss,168,epoch
+LatentAdditive,83,1401.3698824603657,1378.330155006805,Validation reconstruction loss,168,epoch
+LatentAdditive,84,1401.6651099687472,1378.0968236364113,Validation reconstruction loss,168,epoch
+LatentAdditive,85,1400.3894361109872,1378.1976083215557,Validation reconstruction loss,168,epoch
+LatentAdditive,86,1401.4990917288887,1378.6077050699462,Validation reconstruction loss,168,epoch
+LatentAdditive,87,1400.7422279867262,1378.456737013518,Validation reconstruction loss,168,epoch
+LatentAdditive,88,1400.6104921547271,1378.0712653436453,Validation reconstruction loss,168,epoch
+LatentAdditive,89,1401.4788603940976,1378.7875099373823,Validation reconstruction loss,168,epoch
+LatentAdditive,90,1401.159039051692,1377.9449393369844,Validation reconstruction loss,168,epoch
+LatentAdditive,91,1400.7904141639565,1378.093179725123,Validation reconstruction loss,168,epoch
+LatentAdditive,92,1399.2670426455534,1377.7668506104742,Validation reconstruction loss,168,epoch
+LatentAdditive,93,1399.1254288367993,1378.3382922097467,Validation reconstruction loss,168,epoch
+LatentAdditive,94,1399.5235226136451,1377.7250635092782,Validation reconstruction loss,168,epoch
+LatentAdditive,95,1399.6524553608783,1378.0438195616755,Validation reconstruction loss,168,epoch
+LatentAdditive,96,1399.5010387089712,1378.0501011731835,Validation reconstruction loss,168,epoch
+LatentAdditive,97,1398.7754059219224,1378.0696003209407,Validation reconstruction loss,168,epoch
+LatentAdditive,98,1398.8025924317626,1377.8261690123795,Validation reconstruction loss,168,epoch
+LatentAdditive,99,1398.1300315543695,1377.8099238461186,Validation reconstruction loss,168,epoch
+LatentAdditive,100,1397.8590224734887,1378.0632089074932,Validation reconstruction loss,168,epoch
+LatentAdditive,101,1398.182745533473,1377.848427930669,Validation reconstruction loss,168,epoch
+LatentAdditive,102,1398.4454507388543,1377.7629637853984,Validation reconstruction loss,168,epoch
+LatentAdditive,103,1398.1915498493145,1377.8090822357228,Validation reconstruction loss,168,epoch
+LatentAdditive,104,1398.1058421082175,1377.743162222244,Validation reconstruction loss,168,epoch
+LatentAdditive,105,1397.029649619416,1377.9063669584905,Validation reconstruction loss,168,epoch
+LatentAdditive,106,1397.3816099701419,1378.0056908893425,Validation reconstruction loss,168,epoch
+LatentAdditive,107,1398.3645918606776,1377.8875067884999,Validation reconstruction loss,168,epoch
+LatentAdditive,108,1396.6434777670781,1377.6333966790332,Validation reconstruction loss,168,epoch
+LatentAdditive,109,1397.1437836619455,1377.5481913964354,Validation reconstruction loss,168,epoch
+LatentAdditive,110,1396.8472020490728,1377.8530167111599,Validation reconstruction loss,168,epoch
+LatentAdditive,111,1396.5680051924116,1377.967892645192,Validation reconstruction loss,168,epoch
+LatentAdditive,112,1397.086392049575,1377.6014942060563,Validation reconstruction loss,168,epoch
+LatentAdditive,113,1396.697980135094,1377.7217753808104,Validation reconstruction loss,168,epoch
+LatentAdditive,114,1395.9463329921234,1378.0765266354558,Validation reconstruction loss,168,epoch
+LatentAdditive,115,1396.3877220276381,1377.7751121329302,Validation reconstruction loss,168,epoch
+LatentAdditive,116,1397.5747672165771,1377.8459149589091,Validation reconstruction loss,168,epoch
+LatentAdditive,117,1396.666641404228,1377.7529603584328,Validation reconstruction loss,168,epoch
+LatentAdditive,118,1395.9317868827538,1377.9384882174545,Validation reconstruction loss,168,epoch
+LatentAdditive,119,1395.9691443206668,1377.8425243895258,Validation reconstruction loss,168,epoch
+LatentAdditive,120,1395.5480464130417,1377.7250896818075,Validation reconstruction loss,168,epoch
+LatentAdditive,121,1395.9853896522727,1377.9608712507852,Validation reconstruction loss,168,epoch
+LatentAdditive,122,1395.94880730201,1377.6726816455323,Validation reconstruction loss,168,epoch
+LatentAdditive,123,1395.960465256549,1377.9502936639578,Validation reconstruction loss,168,epoch
+LatentAdditive,124,1395.0714946339617,1377.6932156305616,Validation reconstruction loss,168,epoch
+LatentAdditive,125,1395.2790610147604,1377.8305318503324,Validation reconstruction loss,168,epoch
+LatentAdditive,126,1396.068070738199,1378.1907494830925,Validation reconstruction loss,168,epoch
+LatentAdditive,127,1396.7933454639526,1378.0827606047817,Validation reconstruction loss,168,epoch
+LatentAdditive,128,1396.0376693033738,1377.7552340969169,Validation reconstruction loss,168,epoch
+LatentAdditive,129,1395.6101424173983,1378.3352402474613,Validation reconstruction loss,168,epoch
+LatentAdditive,130,1394.8135863429775,1377.7190235847204,Validation reconstruction loss,168,epoch
+LatentAdditive,131,1394.1277261207633,1377.48403128108,Validation reconstruction loss,168,epoch
+LatentAdditive,132,1395.3180008343143,1377.9894997039232,Validation reconstruction loss,168,epoch
+LatentAdditive,133,1395.8010311868948,1377.488881786864,Validation reconstruction loss,168,epoch
+LatentAdditive,134,1395.568368396262,1377.9512730890783,Validation reconstruction loss,168,epoch
+LatentAdditive,135,1395.3271441229833,1377.6342063916588,Validation reconstruction loss,168,epoch
+LatentAdditive,136,1395.2746129660725,1377.9037613605135,Validation reconstruction loss,168,epoch
+LatentAdditive,137,1395.2979022035936,1377.9686316101995,Validation reconstruction loss,168,epoch
+LatentAdditive,138,1395.829292490754,1377.4961555008113,Validation reconstruction loss,168,epoch
+LatentAdditive,139,1394.442976254644,1378.0190208856784,Validation reconstruction loss,168,epoch
+LatentAdditive,140,1395.6649964838869,1377.9577622405648,Validation reconstruction loss,168,epoch
+LatentAdditive,141,1394.7692598276842,1378.0397419633978,Validation reconstruction loss,168,epoch
+LatentAdditive,142,1394.6754948358287,1377.7876426402847,Validation reconstruction loss,168,epoch
+LatentAdditive,143,1393.987308130397,1377.927053480292,Validation reconstruction loss,168,epoch
+LatentAdditive,144,1394.4900048775828,1378.208804643334,Validation reconstruction loss,168,epoch
+LatentAdditive,145,1394.1419457650447,1377.5402085705218,Validation reconstruction loss,168,epoch
+LatentAdditive,146,1394.28131567653,1377.917482513479,Validation reconstruction loss,168,epoch
+LatentAdditive,147,1394.1973627234136,1377.785575214942,Validation reconstruction loss,168,epoch
+LatentAdditive,148,1394.471146692169,1377.7689444128193,Validation reconstruction loss,168,epoch
+LatentAdditive,149,1393.4074471258173,1377.8055293148686,Validation reconstruction loss,168,epoch
+LatentAdditive,150,1393.6593911423934,1377.8939454351837,Validation reconstruction loss,168,epoch
+LatentAdditive,151,1393.9111464097643,1377.632070876845,Validation reconstruction loss,168,epoch
+LatentAdditive,152,1393.661762165368,1377.7525616363066,Validation reconstruction loss,168,epoch
+LatentAdditive,153,1393.435719629987,1377.7186408114792,Validation reconstruction loss,168,epoch
+LatentAdditive,154,1394.0647793286018,1378.1094790766986,Validation reconstruction loss,168,epoch
+LatentAdditive,155,1394.306838482629,1377.630224895637,Validation reconstruction loss,168,epoch
+LatentAdditive,156,1393.7817554521544,1377.76104337606,Validation reconstruction loss,168,epoch
+LatentAdditive,157,1393.2828383086537,1377.960187084511,Validation reconstruction loss,168,epoch
+LatentAdditive,158,1393.8655814974702,1377.8183162312212,Validation reconstruction loss,168,epoch
+LatentAdditive,159,1393.3831506883703,1377.5794677734375,Validation reconstruction loss,168,epoch
+LatentAdditive,160,1393.285489557301,1377.827524667609,Validation reconstruction loss,168,epoch
+LatentAdditive,161,1392.7288651880049,1377.8666442155438,Validation reconstruction loss,168,epoch
+LatentAdditive,162,1393.4492816373477,1377.833253793381,Validation reconstruction loss,168,epoch
+LatentAdditive,163,1392.5850565541602,1377.725363062055,Validation reconstruction loss,168,epoch
+LatentAdditive,164,1392.916300906066,1377.5709492285646,Validation reconstruction loss,168,epoch
+LatentAdditive,165,1392.4480276383574,1377.6578007223618,Validation reconstruction loss,168,epoch
+LatentAdditive,166,1393.3667198325513,1377.6697032934856,Validation reconstruction loss,168,epoch
+LatentAdditive,167,1392.4698810134773,1377.7109526309935,Validation reconstruction loss,168,epoch
+LatentAdditive,168,1393.5161104484866,1377.4450297139997,Validation reconstruction loss,168,epoch
+LatentAdditive,169,1393.078664968287,1377.8704547722336,Validation reconstruction loss,168,epoch
+LatentAdditive,170,1392.6264479779124,1377.6484830974534,Validation reconstruction loss,168,epoch
+LatentAdditive,171,1392.720184511391,1377.6999272485475,Validation reconstruction loss,168,epoch
+LatentAdditive,172,1392.5976358976843,1377.580051747998,Validation reconstruction loss,168,epoch
+LatentAdditive,173,1393.4671288312907,1377.8580841626754,Validation reconstruction loss,168,epoch
+LatentAdditive,174,1392.4876549042194,1377.5442516128821,Validation reconstruction loss,168,epoch
+LatentAdditive,175,1393.022346886087,1377.9822764947785,Validation reconstruction loss,168,epoch
+LatentAdditive,176,1392.4503409601202,1377.6349997464536,Validation reconstruction loss,168,epoch
+LatentAdditive,177,1392.7300844093768,1377.923286476327,Validation reconstruction loss,168,epoch
+LatentAdditive,178,1391.9626512782822,1377.9460659825822,Validation reconstruction loss,168,epoch
+LatentAdditive,179,1392.8904020397292,1377.6482606309542,Validation reconstruction loss,168,epoch
+LatentAdditive,180,1393.075817474507,1378.16320003337,Validation reconstruction loss,168,epoch
+LatentAdditive,181,1391.766271741677,1377.7341453769498,Validation reconstruction loss,168,epoch
+LatentAdditive,182,1391.579844356647,1377.9595329757512,Validation reconstruction loss,168,epoch
+LatentAdditive,183,1392.342190498371,1377.92977112941,Validation reconstruction loss,168,epoch
+LatentAdditive,184,1393.24054441006,1377.5274343314882,Validation reconstruction loss,168,epoch
+LatentAdditive,185,1391.8519427004308,1377.7542045759396,Validation reconstruction loss,168,epoch
+LatentAdditive,186,1392.8942206048064,1377.975099700979,Validation reconstruction loss,168,epoch
+LatentAdditive,187,1392.2942207878464,1377.5957906393949,Validation reconstruction loss,168,epoch
+LatentAdditive,188,1391.7176030358855,1377.9112820777063,Validation reconstruction loss,168,epoch
+LatentAdditive,189,1391.5975783707968,1377.8715397053627,Validation reconstruction loss,168,epoch
+LatentAdditive,190,1391.7579146538067,1377.8402549449722,Validation reconstruction loss,168,epoch
+LatentAdditive,191,1391.9240091603724,1377.4790546155255,Validation reconstruction loss,168,epoch
+LatentAdditive,192,1391.6006128269619,1378.0645664029785,Validation reconstruction loss,168,epoch
+LatentAdditive,193,1392.1388046662325,1377.8897306355998,Validation reconstruction loss,168,epoch
+LatentAdditive,194,1391.2736209323261,1377.761797063115,Validation reconstruction loss,168,epoch
+LatentAdditive,195,1391.071632698492,1377.707015301115,Validation reconstruction loss,168,epoch
+LatentAdditive,196,1392.044346344637,1378.0385247363117,Validation reconstruction loss,168,epoch
+LatentAdditive,197,1391.0020321373086,1377.7235741287818,Validation reconstruction loss,168,epoch
+LatentAdditive,198,1391.647646243808,1377.8164528698178,Validation reconstruction loss,168,epoch
+LatentAdditive,199,1391.9249483303954,1378.111869978146,Validation reconstruction loss,168,epoch
+LatentAdditive,200,1392.6120602418082,1378.078420667792,Validation reconstruction loss,168,epoch
+LatentAdditive,201,1391.8645975262043,1377.7759007848488,Validation reconstruction loss,168,epoch
+LatentAdditive,202,1390.4206993160228,1377.6768422598016,Validation reconstruction loss,168,epoch
+LatentAdditive,203,1390.9756453819507,1378.0851163368927,Validation reconstruction loss,168,epoch
+LatentAdditive,204,1391.4457350175578,1378.0269761077523,Validation reconstruction loss,168,epoch
+LatentAdditive,205,1391.6667520999058,1378.1953315159783,Validation reconstruction loss,168,epoch
+LatentAdditive,206,1391.4526123134037,1377.7954557537034,Validation reconstruction loss,168,epoch
+LatentAdditive,207,1390.7533481956082,1378.0916639676245,Validation reconstruction loss,168,epoch
+LatentAdditive,208,1391.243283212887,1377.9391586840452,Validation reconstruction loss,168,epoch
+LatentAdditive,209,1391.452879028974,1378.0959820260155,Validation reconstruction loss,168,epoch
+LatentAdditive,210,1391.7693100329682,1377.8608782846525,Validation reconstruction loss,168,epoch
+LatentAdditive,211,1390.4012661232177,1378.1408071853407,Validation reconstruction loss,168,epoch
+LatentAdditive,212,1391.0210418537742,1377.903136695849,Validation reconstruction loss,168,epoch
+LatentAdditive,213,1390.9087561675797,1377.8566371080665,Validation reconstruction loss,168,epoch
+LatentAdditive,214,1391.4646810186373,1377.846280556428,Validation reconstruction loss,168,epoch
+LatentAdditive,215,1391.9881665012913,1377.8738298016776,Validation reconstruction loss,168,epoch
+LatentAdditive,216,1390.8291124577438,1377.940288805682,Validation reconstruction loss,168,epoch
+LatentAdditive,217,1390.6586173621727,1377.9898610075115,Validation reconstruction loss,168,epoch
+LatentAdditive,218,1391.1762614687696,1377.917300737084,Validation reconstruction loss,168,epoch
+scLAMBDA,1,760.0961507161459,,Validation effect Pearson,340,epoch
+scLAMBDA,2,731.8502095540365,,Validation effect Pearson,340,epoch
+scLAMBDA,3,716.0813395182291,,Validation effect Pearson,340,epoch
+scLAMBDA,4,712.6098937988281,,Validation effect Pearson,340,epoch
+scLAMBDA,5,702.6497904459635,,Validation effect Pearson,340,epoch
+scLAMBDA,6,705.1229451497396,,Validation effect Pearson,340,epoch
+scLAMBDA,7,691.207285563151,,Validation effect Pearson,340,epoch
+scLAMBDA,8,681.3800455729166,,Validation effect Pearson,340,epoch
+scLAMBDA,9,679.0935363769531,,Validation effect Pearson,340,epoch
+scLAMBDA,10,677.224375406901,0.7582454970071354,Validation effect Pearson,340,epoch
+scLAMBDA,11,672.6812540690104,,Validation effect Pearson,340,epoch
+scLAMBDA,12,675.5513102213541,,Validation effect Pearson,340,epoch
+scLAMBDA,13,671.0852559407552,,Validation effect Pearson,340,epoch
+scLAMBDA,14,670.1054077148438,,Validation effect Pearson,340,epoch
+scLAMBDA,15,667.5858256022135,,Validation effect Pearson,340,epoch
+scLAMBDA,16,668.4482727050781,,Validation effect Pearson,340,epoch
+scLAMBDA,17,666.3323262532552,,Validation effect Pearson,340,epoch
+scLAMBDA,18,665.5757242838541,,Validation effect Pearson,340,epoch
+scLAMBDA,19,664.5387268066406,,Validation effect Pearson,340,epoch
+scLAMBDA,20,662.5530497233073,0.8166569823644285,Validation effect Pearson,340,epoch
+scLAMBDA,21,662.5838928222656,,Validation effect Pearson,340,epoch
+scLAMBDA,22,663.1351216634115,,Validation effect Pearson,340,epoch
+scLAMBDA,23,660.6277058919271,,Validation effect Pearson,340,epoch
+scLAMBDA,24,657.03515625,,Validation effect Pearson,340,epoch
+scLAMBDA,25,659.5675659179688,,Validation effect Pearson,340,epoch
+scLAMBDA,26,658.8848673502604,,Validation effect Pearson,340,epoch
+scLAMBDA,27,655.4214884440104,,Validation effect Pearson,340,epoch
+scLAMBDA,28,656.5607198079427,,Validation effect Pearson,340,epoch
+scLAMBDA,29,653.3115743001302,,Validation effect Pearson,340,epoch
+scLAMBDA,30,656.6002807617188,0.8414294814006641,Validation effect Pearson,340,epoch
+scLAMBDA,31,653.6575317382812,,Validation effect Pearson,340,epoch
+scLAMBDA,32,653.158945719401,,Validation effect Pearson,340,epoch
+scLAMBDA,33,651.9908345540365,,Validation effect Pearson,340,epoch
+scLAMBDA,34,652.5782775878906,,Validation effect Pearson,340,epoch
+scLAMBDA,35,649.7953491210938,,Validation effect Pearson,340,epoch
+scLAMBDA,36,649.6243591308594,,Validation effect Pearson,340,epoch
+scLAMBDA,37,649.9412027994791,,Validation effect Pearson,340,epoch
+scLAMBDA,38,650.314687093099,,Validation effect Pearson,340,epoch
+scLAMBDA,39,651.1288757324219,,Validation effect Pearson,340,epoch
+scLAMBDA,40,648.6753946940104,0.8411211715207191,Validation effect Pearson,340,epoch
+scLAMBDA,41,650.0205586751302,,Validation effect Pearson,340,epoch
+scLAMBDA,42,651.220713297526,,Validation effect Pearson,340,epoch
+scLAMBDA,43,649.95361328125,,Validation effect Pearson,340,epoch
+scLAMBDA,44,649.8074849446615,,Validation effect Pearson,340,epoch
+scLAMBDA,45,647.3569132486979,,Validation effect Pearson,340,epoch
+scLAMBDA,46,646.8464965820312,,Validation effect Pearson,340,epoch
+scLAMBDA,47,646.3036702473959,,Validation effect Pearson,340,epoch
+scLAMBDA,48,645.0633544921875,,Validation effect Pearson,340,epoch
+scLAMBDA,49,647.3193155924479,,Validation effect Pearson,340,epoch
+scLAMBDA,50,645.2607014973959,0.8502125382500477,Validation effect Pearson,340,epoch
+scLAMBDA,51,646.4694417317709,,Validation effect Pearson,340,epoch
+scLAMBDA,52,645.9622599283854,,Validation effect Pearson,340,epoch
+scLAMBDA,53,647.0435791015625,,Validation effect Pearson,340,epoch
+scLAMBDA,54,648.2350158691406,,Validation effect Pearson,340,epoch
+scLAMBDA,55,646.114980061849,,Validation effect Pearson,340,epoch
+scLAMBDA,56,646.1151021321615,,Validation effect Pearson,340,epoch
+scLAMBDA,57,644.7755432128906,,Validation effect Pearson,340,epoch
+scLAMBDA,58,646.0286865234375,,Validation effect Pearson,340,epoch
+scLAMBDA,59,643.963124593099,,Validation effect Pearson,340,epoch
+scLAMBDA,60,645.2094421386719,0.8509503603300689,Validation effect Pearson,340,epoch
+scLAMBDA,61,644.48779296875,,Validation effect Pearson,340,epoch
+scLAMBDA,62,643.5761922200521,,Validation effect Pearson,340,epoch
+scLAMBDA,63,643.3079935709635,,Validation effect Pearson,340,epoch
+scLAMBDA,64,643.0965983072916,,Validation effect Pearson,340,epoch
+scLAMBDA,65,644.9630025227865,,Validation effect Pearson,340,epoch
+scLAMBDA,66,643.3465169270834,,Validation effect Pearson,340,epoch
+scLAMBDA,67,643.6679484049479,,Validation effect Pearson,340,epoch
+scLAMBDA,68,643.3465474446615,,Validation effect Pearson,340,epoch
+scLAMBDA,69,642.5726013183594,,Validation effect Pearson,340,epoch
+scLAMBDA,70,643.4812418619791,0.8535898908559236,Validation effect Pearson,340,epoch
+scLAMBDA,71,643.385498046875,,Validation effect Pearson,340,epoch
+scLAMBDA,72,643.7062174479166,,Validation effect Pearson,340,epoch
+scLAMBDA,73,644.6316223144531,,Validation effect Pearson,340,epoch
+scLAMBDA,74,643.1837870279948,,Validation effect Pearson,340,epoch
+scLAMBDA,75,643.7804768880209,,Validation effect Pearson,340,epoch
+scLAMBDA,76,643.2171223958334,,Validation effect Pearson,340,epoch
+scLAMBDA,77,642.9499206542969,,Validation effect Pearson,340,epoch
+scLAMBDA,78,643.655751546224,,Validation effect Pearson,340,epoch
+scLAMBDA,79,643.2795613606771,,Validation effect Pearson,340,epoch
+scLAMBDA,80,644.130137125651,0.8564023045816979,Validation effect Pearson,340,epoch
+scLAMBDA,81,644.5051676432291,,Validation effect Pearson,340,epoch
+scLAMBDA,82,644.2684834798177,,Validation effect Pearson,340,epoch
+scLAMBDA,83,643.2520853678385,,Validation effect Pearson,340,epoch
+scLAMBDA,84,643.0494181315104,,Validation effect Pearson,340,epoch
+scLAMBDA,85,643.0415445963541,,Validation effect Pearson,340,epoch
+scLAMBDA,86,641.862803141276,,Validation effect Pearson,340,epoch
+scLAMBDA,87,644.411122639974,,Validation effect Pearson,340,epoch
+scLAMBDA,88,642.4799092610677,,Validation effect Pearson,340,epoch
+scLAMBDA,89,643.557871500651,,Validation effect Pearson,340,epoch
+scLAMBDA,90,642.3432108561198,0.8608334601462286,Validation effect Pearson,340,epoch
+scLAMBDA,91,643.1653951009115,,Validation effect Pearson,340,epoch
+scLAMBDA,92,642.1784871419271,,Validation effect Pearson,340,epoch
+scLAMBDA,93,644.9933573404948,,Validation effect Pearson,340,epoch
+scLAMBDA,94,642.4491068522135,,Validation effect Pearson,340,epoch
+scLAMBDA,95,644.4261372884115,,Validation effect Pearson,340,epoch
+scLAMBDA,96,643.1912129720052,,Validation effect Pearson,340,epoch
+scLAMBDA,97,642.6149190266927,,Validation effect Pearson,340,epoch
+scLAMBDA,98,641.8699849446615,,Validation effect Pearson,340,epoch
+scLAMBDA,99,642.7876790364584,,Validation effect Pearson,340,epoch
+scLAMBDA,100,642.6175537109375,0.8601833996060445,Validation effect Pearson,340,epoch
+scLAMBDA,101,641.5947469075521,,Validation effect Pearson,340,epoch
+scLAMBDA,102,642.1566772460938,,Validation effect Pearson,340,epoch
+scLAMBDA,103,642.291269938151,,Validation effect Pearson,340,epoch
+scLAMBDA,104,642.6888122558594,,Validation effect Pearson,340,epoch
+scLAMBDA,105,642.7907511393229,,Validation effect Pearson,340,epoch
+scLAMBDA,106,643.176279703776,,Validation effect Pearson,340,epoch
+scLAMBDA,107,642.9122416178385,,Validation effect Pearson,340,epoch
+scLAMBDA,108,642.6076354980469,,Validation effect Pearson,340,epoch
+scLAMBDA,109,642.4985860188802,,Validation effect Pearson,340,epoch
+scLAMBDA,110,642.8971964518229,0.8600568042783854,Validation effect Pearson,340,epoch
+scLAMBDA,111,643.7692260742188,,Validation effect Pearson,340,epoch
+scLAMBDA,112,642.0609639485677,,Validation effect Pearson,340,epoch
+scLAMBDA,113,643.5985819498698,,Validation effect Pearson,340,epoch
+scLAMBDA,114,642.2056376139323,,Validation effect Pearson,340,epoch
+scLAMBDA,115,642.9683430989584,,Validation effect Pearson,340,epoch
+scLAMBDA,116,642.5163777669271,,Validation effect Pearson,340,epoch
+scLAMBDA,117,644.7937825520834,,Validation effect Pearson,340,epoch
+scLAMBDA,118,642.8674723307291,,Validation effect Pearson,340,epoch
+scLAMBDA,119,642.6959737141927,,Validation effect Pearson,340,epoch
+scLAMBDA,120,642.4514465332031,0.860458518335934,Validation effect Pearson,340,epoch
+scLAMBDA,121,644.1259765625,,Validation effect Pearson,340,epoch
+scLAMBDA,122,642.6669108072916,,Validation effect Pearson,340,epoch
+scLAMBDA,123,642.8283081054688,,Validation effect Pearson,340,epoch
+scLAMBDA,124,641.9198913574219,,Validation effect Pearson,340,epoch
+scLAMBDA,125,642.0927429199219,,Validation effect Pearson,340,epoch
+scLAMBDA,126,644.2467753092448,,Validation effect Pearson,340,epoch
+scLAMBDA,127,642.7897338867188,,Validation effect Pearson,340,epoch
+scLAMBDA,128,643.5090535481771,,Validation effect Pearson,340,epoch
+scLAMBDA,129,641.8256123860677,,Validation effect Pearson,340,epoch
+scLAMBDA,130,643.831787109375,0.8606478276665356,Validation effect Pearson,340,epoch
+scLAMBDA,131,644.1831766764323,,Validation effect Pearson,340,epoch
+scLAMBDA,132,642.514902750651,,Validation effect Pearson,340,epoch
+scLAMBDA,133,642.7486673990885,,Validation effect Pearson,340,epoch
+scLAMBDA,134,641.9957377115885,,Validation effect Pearson,340,epoch
+scLAMBDA,135,642.2913004557291,,Validation effect Pearson,340,epoch
+scLAMBDA,136,643.1042887369791,,Validation effect Pearson,340,epoch
+scLAMBDA,137,641.4076232910156,,Validation effect Pearson,340,epoch
+scLAMBDA,138,643.1515401204427,,Validation effect Pearson,340,epoch
+scLAMBDA,139,643.4915262858073,,Validation effect Pearson,340,epoch
+scLAMBDA,140,643.6026306152344,0.8608762232537087,Validation effect Pearson,340,epoch
+scLAMBDA,141,641.9505106608073,,Validation effect Pearson,340,epoch
+scLAMBDA,142,643.6812133789062,,Validation effect Pearson,340,epoch
+scLAMBDA,143,643.1455891927084,,Validation effect Pearson,340,epoch
+scLAMBDA,144,643.320790608724,,Validation effect Pearson,340,epoch
+scLAMBDA,145,643.4482421875,,Validation effect Pearson,340,epoch
+scLAMBDA,146,642.6680704752604,,Validation effect Pearson,340,epoch
+scLAMBDA,147,642.7508646647135,,Validation effect Pearson,340,epoch
+scLAMBDA,148,643.4926045735677,,Validation effect Pearson,340,epoch
+scLAMBDA,149,641.7724609375,,Validation effect Pearson,340,epoch
+scLAMBDA,150,643.9266052246094,0.8609172256862182,Validation effect Pearson,340,epoch
+scLAMBDA,151,642.9551391601562,,Validation effect Pearson,340,epoch
+scLAMBDA,152,643.6022542317709,,Validation effect Pearson,340,epoch
+scLAMBDA,153,642.4251708984375,,Validation effect Pearson,340,epoch
+scLAMBDA,154,642.0917765299479,,Validation effect Pearson,340,epoch
+scLAMBDA,155,643.4557189941406,,Validation effect Pearson,340,epoch
+scLAMBDA,156,642.4872538248698,,Validation effect Pearson,340,epoch
+scLAMBDA,157,641.3634643554688,,Validation effect Pearson,340,epoch
+scLAMBDA,158,642.3936665852865,,Validation effect Pearson,340,epoch
+scLAMBDA,159,643.2944742838541,,Validation effect Pearson,340,epoch
+scLAMBDA,160,642.0746053059896,0.8609202690006724,Validation effect Pearson,340,epoch
+scLAMBDA,161,643.0106811523438,,Validation effect Pearson,340,epoch
+scLAMBDA,162,642.6520487467448,,Validation effect Pearson,340,epoch
+scLAMBDA,163,643.0358683268229,,Validation effect Pearson,340,epoch
+scLAMBDA,164,642.3386535644531,,Validation effect Pearson,340,epoch
+scLAMBDA,165,643.3862508138021,,Validation effect Pearson,340,epoch
+scLAMBDA,166,644.8393961588541,,Validation effect Pearson,340,epoch
+scLAMBDA,167,642.7450663248698,,Validation effect Pearson,340,epoch
+scLAMBDA,168,643.6372578938802,,Validation effect Pearson,340,epoch
+scLAMBDA,169,641.9025573730469,,Validation effect Pearson,340,epoch
+scLAMBDA,170,642.1781921386719,0.8609632022549195,Validation effect Pearson,340,epoch
+scLAMBDA,171,642.2145182291666,,Validation effect Pearson,340,epoch
+scLAMBDA,172,641.8078002929688,,Validation effect Pearson,340,epoch
+scLAMBDA,173,641.9803161621094,,Validation effect Pearson,340,epoch
+scLAMBDA,174,642.7952473958334,,Validation effect Pearson,340,epoch
+scLAMBDA,175,640.9210611979166,,Validation effect Pearson,340,epoch
+scLAMBDA,176,642.2781066894531,,Validation effect Pearson,340,epoch
+scLAMBDA,177,641.0110982259115,,Validation effect Pearson,340,epoch
+scLAMBDA,178,644.4179178873698,,Validation effect Pearson,340,epoch
+scLAMBDA,179,642.7572733561198,,Validation effect Pearson,340,epoch
+scLAMBDA,180,642.2634582519531,0.860988526946878,Validation effect Pearson,340,epoch
+scLAMBDA,181,643.1095581054688,,Validation effect Pearson,340,epoch
+scLAMBDA,182,643.8089396158854,,Validation effect Pearson,340,epoch
+scLAMBDA,183,643.6310729980469,,Validation effect Pearson,340,epoch
+scLAMBDA,184,643.5189107259115,,Validation effect Pearson,340,epoch
+scLAMBDA,185,641.6808573404948,,Validation effect Pearson,340,epoch
+scLAMBDA,186,642.3284505208334,,Validation effect Pearson,340,epoch
+scLAMBDA,187,642.7431233723959,,Validation effect Pearson,340,epoch
+scLAMBDA,188,644.2355041503906,,Validation effect Pearson,340,epoch
+scLAMBDA,189,644.1566263834635,,Validation effect Pearson,340,epoch
+scLAMBDA,190,641.4063517252604,0.8609923082563077,Validation effect Pearson,340,epoch
+scLAMBDA,191,643.3905131022135,,Validation effect Pearson,340,epoch
+scLAMBDA,192,643.0037129720052,,Validation effect Pearson,340,epoch
+scLAMBDA,193,645.0878092447916,,Validation effect Pearson,340,epoch
+scLAMBDA,194,643.8969523111979,,Validation effect Pearson,340,epoch
+scLAMBDA,195,642.6108703613281,,Validation effect Pearson,340,epoch
+scLAMBDA,196,642.3952331542969,,Validation effect Pearson,340,epoch
+scLAMBDA,197,643.2472534179688,,Validation effect Pearson,340,epoch
+scLAMBDA,198,643.6312052408854,,Validation effect Pearson,340,epoch
+scLAMBDA,199,642.5934549967448,,Validation effect Pearson,340,epoch
+scLAMBDA,200,642.0743611653646,0.8609864174712166,Validation effect Pearson,340,epoch
+scLAMBDA,201,642.5161844889323,,Validation effect Pearson,340,epoch
+scLAMBDA,202,640.944346110026,,Validation effect Pearson,340,epoch
+scLAMBDA,203,641.9967651367188,,Validation effect Pearson,340,epoch
+scLAMBDA,204,641.7230733235677,,Validation effect Pearson,340,epoch
+scLAMBDA,205,642.2915242513021,,Validation effect Pearson,340,epoch
+scLAMBDA,206,641.5399169921875,,Validation effect Pearson,340,epoch
+scLAMBDA,207,642.1338602701823,,Validation effect Pearson,340,epoch
+scLAMBDA,208,640.8313700358073,,Validation effect Pearson,340,epoch
+scLAMBDA,209,643.1733907063802,,Validation effect Pearson,340,epoch
+scLAMBDA,210,643.1494344075521,0.8609934314892161,Validation effect Pearson,340,epoch
+scLAMBDA,211,643.3990681966146,,Validation effect Pearson,340,epoch
+scLAMBDA,212,642.0315958658854,,Validation effect Pearson,340,epoch
+scLAMBDA,213,642.5068054199219,,Validation effect Pearson,340,epoch
+scLAMBDA,214,641.552724202474,,Validation effect Pearson,340,epoch
+scLAMBDA,215,643.3657836914062,,Validation effect Pearson,340,epoch
+scLAMBDA,216,641.8613484700521,,Validation effect Pearson,340,epoch
+scLAMBDA,217,642.616953531901,,Validation effect Pearson,340,epoch
+scLAMBDA,218,642.7353719075521,,Validation effect Pearson,340,epoch
+scLAMBDA,219,643.1425984700521,,Validation effect Pearson,340,epoch
+scLAMBDA,220,642.3857116699219,0.8609956914807175,Validation effect Pearson,340,epoch
+scLAMBDA,221,642.0550028483073,,Validation effect Pearson,340,epoch
+scLAMBDA,222,642.1095377604166,,Validation effect Pearson,340,epoch
+scLAMBDA,223,643.8162027994791,,Validation effect Pearson,340,epoch
+scLAMBDA,224,642.2906595865885,,Validation effect Pearson,340,epoch
+scLAMBDA,225,642.2131144205729,,Validation effect Pearson,340,epoch
+scLAMBDA,226,642.0657755533854,,Validation effect Pearson,340,epoch
+scLAMBDA,227,641.5393269856771,,Validation effect Pearson,340,epoch
+scLAMBDA,228,642.3057556152344,,Validation effect Pearson,340,epoch
+scLAMBDA,229,641.9942626953125,,Validation effect Pearson,340,epoch
+scLAMBDA,230,643.128916422526,0.8609952966528284,Validation effect Pearson,340,epoch
+scLAMBDA,231,640.9546610514323,,Validation effect Pearson,340,epoch
+scLAMBDA,232,641.9920959472656,,Validation effect Pearson,340,epoch
+scLAMBDA,233,643.2940063476562,,Validation effect Pearson,340,epoch
+scLAMBDA,234,640.7944132486979,,Validation effect Pearson,340,epoch
+scLAMBDA,235,642.8684387207031,,Validation effect Pearson,340,epoch
+scLAMBDA,236,643.4551086425781,,Validation effect Pearson,340,epoch
+scLAMBDA,237,640.5945434570312,,Validation effect Pearson,340,epoch
+scLAMBDA,238,642.8111775716146,,Validation effect Pearson,340,epoch
+scLAMBDA,239,641.7274068196615,,Validation effect Pearson,340,epoch
+scLAMBDA,240,642.9689534505209,0.8609971524392286,Validation effect Pearson,340,epoch
+scLAMBDA,241,642.6328938802084,,Validation effect Pearson,340,epoch
+scLAMBDA,242,642.1096394856771,,Validation effect Pearson,340,epoch
+scLAMBDA,243,642.654042561849,,Validation effect Pearson,340,epoch
+scLAMBDA,244,642.2873942057291,,Validation effect Pearson,340,epoch
+scLAMBDA,245,642.6776733398438,,Validation effect Pearson,340,epoch
+scLAMBDA,246,644.4351399739584,,Validation effect Pearson,340,epoch
+scLAMBDA,247,644.1367492675781,,Validation effect Pearson,340,epoch
+scLAMBDA,248,642.0892944335938,,Validation effect Pearson,340,epoch
+scLAMBDA,249,640.2628987630209,,Validation effect Pearson,340,epoch
+scLAMBDA,250,642.0627746582031,0.8609973342510852,Validation effect Pearson,340,epoch
+scLAMBDA,251,642.3253072102865,,Validation effect Pearson,340,epoch
+scLAMBDA,252,642.3658650716146,,Validation effect Pearson,340,epoch
+scLAMBDA,253,643.014170328776,,Validation effect Pearson,340,epoch
+scLAMBDA,254,643.0133768717448,,Validation effect Pearson,340,epoch
+scLAMBDA,255,643.1517639160156,,Validation effect Pearson,340,epoch
+scLAMBDA,256,642.5855509440104,,Validation effect Pearson,340,epoch
+scLAMBDA,257,642.8796793619791,,Validation effect Pearson,340,epoch
+scLAMBDA,258,642.8100382486979,,Validation effect Pearson,340,epoch
+scLAMBDA,259,642.1291198730469,,Validation effect Pearson,340,epoch
+scLAMBDA,260,643.6506144205729,0.8609973456597292,Validation effect Pearson,340,epoch
+scLAMBDA,261,642.3132832845052,,Validation effect Pearson,340,epoch
+scLAMBDA,262,643.0709228515625,,Validation effect Pearson,340,epoch
+scLAMBDA,263,642.3245849609375,,Validation effect Pearson,340,epoch
+scLAMBDA,264,644.489003499349,,Validation effect Pearson,340,epoch
+scLAMBDA,265,642.0984497070312,,Validation effect Pearson,340,epoch
+scLAMBDA,266,643.3202006022135,,Validation effect Pearson,340,epoch
+scLAMBDA,267,640.5752258300781,,Validation effect Pearson,340,epoch
+scLAMBDA,268,642.1800333658854,,Validation effect Pearson,340,epoch
+scLAMBDA,269,641.908701578776,,Validation effect Pearson,340,epoch
+scLAMBDA,270,641.533213297526,0.8609973691198817,Validation effect Pearson,340,epoch
+scLAMBDA,271,642.7581481933594,,Validation effect Pearson,340,epoch
+scLAMBDA,272,642.8918863932291,,Validation effect Pearson,340,epoch
+scLAMBDA,273,643.1567687988281,,Validation effect Pearson,340,epoch
+scLAMBDA,274,642.5892944335938,,Validation effect Pearson,340,epoch
+scLAMBDA,275,641.5724792480469,,Validation effect Pearson,340,epoch
+scLAMBDA,276,643.1781209309896,,Validation effect Pearson,340,epoch
+scLAMBDA,277,643.4437561035156,,Validation effect Pearson,340,epoch
+scLAMBDA,278,643.2787068684896,,Validation effect Pearson,340,epoch
+scLAMBDA,279,642.2197469075521,,Validation effect Pearson,340,epoch
+scLAMBDA,280,642.8521931966146,0.8609973736942904,Validation effect Pearson,340,epoch
+scLAMBDA,281,642.624033610026,,Validation effect Pearson,340,epoch
+scLAMBDA,282,642.0737813313802,,Validation effect Pearson,340,epoch
+scLAMBDA,283,643.4093221028646,,Validation effect Pearson,340,epoch
+scLAMBDA,284,641.5366516113281,,Validation effect Pearson,340,epoch
+scLAMBDA,285,642.6716105143229,,Validation effect Pearson,340,epoch
+scLAMBDA,286,642.4909159342448,,Validation effect Pearson,340,epoch
+scLAMBDA,287,642.2592976888021,,Validation effect Pearson,340,epoch
+scLAMBDA,288,643.5691833496094,,Validation effect Pearson,340,epoch
+scLAMBDA,289,642.3212381998698,,Validation effect Pearson,340,epoch
+scLAMBDA,290,642.2459106445312,0.8609973814012944,Validation effect Pearson,340,epoch
+scLAMBDA,291,643.9595336914062,,Validation effect Pearson,340,epoch
+scLAMBDA,292,641.9398091634115,,Validation effect Pearson,340,epoch
+scLAMBDA,293,643.3893737792969,,Validation effect Pearson,340,epoch
+scLAMBDA,294,643.463633219401,,Validation effect Pearson,340,epoch
+scLAMBDA,295,643.025146484375,,Validation effect Pearson,340,epoch
+scLAMBDA,296,643.5733744303385,,Validation effect Pearson,340,epoch
+scLAMBDA,297,643.9867350260416,,Validation effect Pearson,340,epoch
+scLAMBDA,298,641.9300740559896,,Validation effect Pearson,340,epoch
+scLAMBDA,299,642.3389892578125,,Validation effect Pearson,340,epoch
+scLAMBDA,300,643.455332438151,0.8609973820909409,Validation effect Pearson,340,epoch
+scLAMBDA,301,642.5196634928385,,Validation effect Pearson,340,epoch
+scLAMBDA,302,643.7230936686198,,Validation effect Pearson,340,epoch
+scLAMBDA,303,642.6952514648438,,Validation effect Pearson,340,epoch
+scLAMBDA,304,643.6092325846354,,Validation effect Pearson,340,epoch
+scLAMBDA,305,642.9294942220052,,Validation effect Pearson,340,epoch
+scLAMBDA,306,642.8210042317709,,Validation effect Pearson,340,epoch
+scLAMBDA,307,640.8725992838541,,Validation effect Pearson,340,epoch
+scLAMBDA,308,645.1359456380209,,Validation effect Pearson,340,epoch
+scLAMBDA,309,643.7055053710938,,Validation effect Pearson,340,epoch
+scLAMBDA,310,643.8758850097656,0.8609973825164029,Validation effect Pearson,340,epoch
+scLAMBDA,311,642.1530558268229,,Validation effect Pearson,340,epoch
+scLAMBDA,312,642.085439046224,,Validation effect Pearson,340,epoch
+scLAMBDA,313,643.9551391601562,,Validation effect Pearson,340,epoch
+scLAMBDA,314,643.8594462076823,,Validation effect Pearson,340,epoch
+scLAMBDA,315,643.0743509928385,,Validation effect Pearson,340,epoch
+scLAMBDA,316,644.4282430013021,,Validation effect Pearson,340,epoch
+scLAMBDA,317,642.3785502115885,,Validation effect Pearson,340,epoch
+scLAMBDA,318,642.549306233724,,Validation effect Pearson,340,epoch
+scLAMBDA,319,641.4803263346354,,Validation effect Pearson,340,epoch
+scLAMBDA,320,641.9043477376302,0.8609973821811083,Validation effect Pearson,340,epoch
+scLAMBDA,321,643.4271647135416,,Validation effect Pearson,340,epoch
+scLAMBDA,322,642.9467163085938,,Validation effect Pearson,340,epoch
+scLAMBDA,323,642.670654296875,,Validation effect Pearson,340,epoch
+scLAMBDA,324,644.3179931640625,,Validation effect Pearson,340,epoch
+scLAMBDA,325,641.1699422200521,,Validation effect Pearson,340,epoch
+scLAMBDA,326,644.3684488932291,,Validation effect Pearson,340,epoch
+scLAMBDA,327,643.0197041829427,,Validation effect Pearson,340,epoch
+scLAMBDA,328,643.237559000651,,Validation effect Pearson,340,epoch
+scLAMBDA,329,641.4373067220052,,Validation effect Pearson,340,epoch
+scLAMBDA,330,642.6766967773438,0.8609973861276766,Validation effect Pearson,340,epoch
+scLAMBDA,331,642.0837605794271,,Validation effect Pearson,340,epoch
+scLAMBDA,332,643.0795186360677,,Validation effect Pearson,340,epoch
+scLAMBDA,333,643.145985921224,,Validation effect Pearson,340,epoch
+scLAMBDA,334,644.3025716145834,,Validation effect Pearson,340,epoch
+scLAMBDA,335,641.9209289550781,,Validation effect Pearson,340,epoch
+scLAMBDA,336,641.5216878255209,,Validation effect Pearson,340,epoch
+scLAMBDA,337,644.0254211425781,,Validation effect Pearson,340,epoch
+scLAMBDA,338,640.905029296875,,Validation effect Pearson,340,epoch
+scLAMBDA,339,642.3863016764323,,Validation effect Pearson,340,epoch
+scLAMBDA,340,642.554941813151,0.8609973862652628,Validation effect Pearson,340,epoch
+scLAMBDA,341,642.7398173014323,,Validation effect Pearson,340,epoch
+scLAMBDA,342,642.6056823730469,,Validation effect Pearson,340,epoch
+scLAMBDA,343,643.8519388834635,,Validation effect Pearson,340,epoch
+scLAMBDA,344,641.5457153320312,,Validation effect Pearson,340,epoch
+scLAMBDA,345,642.8282775878906,,Validation effect Pearson,340,epoch
+scLAMBDA,346,642.9388326009115,,Validation effect Pearson,340,epoch
+scLAMBDA,347,642.4701843261719,,Validation effect Pearson,340,epoch
+scLAMBDA,348,643.416758219401,,Validation effect Pearson,340,epoch
+scLAMBDA,349,643.1104634602865,,Validation effect Pearson,340,epoch
+scLAMBDA,350,642.7984212239584,0.8609973860396117,Validation effect Pearson,340,epoch
+scLAMBDA,351,643.1491292317709,,Validation effect Pearson,340,epoch
+scLAMBDA,352,644.0985717773438,,Validation effect Pearson,340,epoch
+scLAMBDA,353,643.1068827311198,,Validation effect Pearson,340,epoch
+scLAMBDA,354,643.7860514322916,,Validation effect Pearson,340,epoch
+scLAMBDA,355,643.1846211751302,,Validation effect Pearson,340,epoch
+scLAMBDA,356,642.9073181152344,,Validation effect Pearson,340,epoch
+scLAMBDA,357,642.0998128255209,,Validation effect Pearson,340,epoch
+scLAMBDA,358,642.9790547688802,,Validation effect Pearson,340,epoch
+scLAMBDA,359,642.567138671875,,Validation effect Pearson,340,epoch
+scLAMBDA,360,641.5888468424479,0.8609973859027109,Validation effect Pearson,340,epoch
+scLAMBDA,361,642.4879557291666,,Validation effect Pearson,340,epoch
+scLAMBDA,362,642.0666198730469,,Validation effect Pearson,340,epoch
+scLAMBDA,363,643.6916707356771,,Validation effect Pearson,340,epoch
+scLAMBDA,364,643.0441487630209,,Validation effect Pearson,340,epoch
+scLAMBDA,365,644.6808369954427,,Validation effect Pearson,340,epoch
+scLAMBDA,366,642.6812744140625,,Validation effect Pearson,340,epoch
+scLAMBDA,367,643.7511901855469,,Validation effect Pearson,340,epoch
+scLAMBDA,368,642.8156433105469,,Validation effect Pearson,340,epoch
+scLAMBDA,369,642.5930379231771,,Validation effect Pearson,340,epoch
+scLAMBDA,370,642.6175537109375,0.8609973858242669,Validation effect Pearson,340,epoch
+scLAMBDA,371,642.3595784505209,,Validation effect Pearson,340,epoch
+scLAMBDA,372,642.0470174153646,,Validation effect Pearson,340,epoch
+scLAMBDA,373,641.8121134440104,,Validation effect Pearson,340,epoch
+scLAMBDA,374,643.7321065266927,,Validation effect Pearson,340,epoch
+scLAMBDA,375,643.2732645670573,,Validation effect Pearson,340,epoch
+scLAMBDA,376,643.6704305013021,,Validation effect Pearson,340,epoch
+scLAMBDA,377,642.4485778808594,,Validation effect Pearson,340,epoch
+scLAMBDA,378,642.5755818684896,,Validation effect Pearson,340,epoch
+scLAMBDA,379,642.9625651041666,,Validation effect Pearson,340,epoch
+scLAMBDA,380,642.3384094238281,0.8609973857976557,Validation effect Pearson,340,epoch
+scLAMBDA,381,642.4190673828125,,Validation effect Pearson,340,epoch
+scLAMBDA,382,643.7091674804688,,Validation effect Pearson,340,epoch
+scLAMBDA,383,643.1860555013021,,Validation effect Pearson,340,epoch
+scLAMBDA,384,642.9296671549479,,Validation effect Pearson,340,epoch
+scLAMBDA,385,643.2135416666666,,Validation effect Pearson,340,epoch
+scLAMBDA,386,642.4593607584635,,Validation effect Pearson,340,epoch
+scLAMBDA,387,644.2278544108073,,Validation effect Pearson,340,epoch
+scLAMBDA,388,643.237782796224,,Validation effect Pearson,340,epoch
+scLAMBDA,389,643.8196716308594,,Validation effect Pearson,340,epoch
+scLAMBDA,390,643.1578369140625,0.8609973857452787,Validation effect Pearson,340,epoch
+SetTransformer,1,0.23335863649845123,0.336895614862442,Validation RMSE,2310,step
+SetTransformer,10,0.2062484472990036,0.31483250856399536,Validation RMSE,2310,step
+SetTransformer,20,0.19208762049674988,0.3045603036880493,Validation RMSE,2310,step
+SetTransformer,30,0.1850445419549942,0.2999081015586853,Validation RMSE,2310,step
+SetTransformer,40,0.180177241563797,0.2964251637458801,Validation RMSE,2310,step
+SetTransformer,50,0.1761539876461029,0.2931060194969177,Validation RMSE,2310,step
+SetTransformer,60,0.17204514145851135,0.2894302308559418,Validation RMSE,2310,step
+SetTransformer,70,0.16735506057739258,0.28490230441093445,Validation RMSE,2310,step
+SetTransformer,80,0.16180339455604553,0.279152512550354,Validation RMSE,2310,step
+SetTransformer,90,0.15539169311523438,0.272400826215744,Validation RMSE,2310,step
+SetTransformer,100,0.14820097386837006,0.2645752727985382,Validation RMSE,2310,step
+SetTransformer,110,0.14058327674865723,0.2560301423072815,Validation RMSE,2310,step
+SetTransformer,120,0.13280683755874634,0.2469702810049057,Validation RMSE,2310,step
+SetTransformer,130,0.12512390315532684,0.23765122890472412,Validation RMSE,2310,step
+SetTransformer,140,0.11779230087995529,0.22827012836933136,Validation RMSE,2310,step
+SetTransformer,150,0.11075729131698608,0.21883083879947662,Validation RMSE,2310,step
+SetTransformer,160,0.10415036976337433,0.2098347693681717,Validation RMSE,2310,step
+SetTransformer,170,0.09834843128919601,0.2016194611787796,Validation RMSE,2310,step
+SetTransformer,180,0.09321840107440948,0.19407060742378235,Validation RMSE,2310,step
+SetTransformer,190,0.08871780335903168,0.18724025785923004,Validation RMSE,2310,step
+SetTransformer,200,0.08475164324045181,0.1810770481824875,Validation RMSE,2310,step
+SetTransformer,210,0.08135144412517548,0.17560897767543793,Validation RMSE,2310,step
+SetTransformer,220,0.0782451257109642,0.17080749571323395,Validation RMSE,2310,step
+SetTransformer,230,0.07539547979831696,0.1664760410785675,Validation RMSE,2310,step
+SetTransformer,240,0.07279277592897415,0.16257520020008087,Validation RMSE,2310,step
+SetTransformer,250,0.07040238380432129,0.15903741121292114,Validation RMSE,2310,step
+SetTransformer,260,0.0681053176522255,0.155734121799469,Validation RMSE,2310,step
+SetTransformer,270,0.06587842851877213,0.1526559740304947,Validation RMSE,2310,step
+SetTransformer,280,0.06375779956579208,0.14983873069286346,Validation RMSE,2310,step
+SetTransformer,290,0.06179915368556976,0.14721621572971344,Validation RMSE,2310,step
+SetTransformer,300,0.059914566576480865,0.14481621980667114,Validation RMSE,2310,step
+SetTransformer,310,0.05811352655291557,0.14240141212940216,Validation RMSE,2310,step
+SetTransformer,320,0.05636243522167206,0.14020656049251556,Validation RMSE,2310,step
+SetTransformer,330,0.05468263104557991,0.138057142496109,Validation RMSE,2310,step
+SetTransformer,340,0.05313314124941826,0.1361423283815384,Validation RMSE,2310,step
+SetTransformer,350,0.051601868122816086,0.1343071162700653,Validation RMSE,2310,step
+SetTransformer,360,0.05017421394586563,0.1325720250606537,Validation RMSE,2310,step
+SetTransformer,370,0.0488499253988266,0.13099166750907898,Validation RMSE,2310,step
+SetTransformer,380,0.047639161348342896,0.12950196862220764,Validation RMSE,2310,step
+SetTransformer,390,0.04641677811741829,0.1280381977558136,Validation RMSE,2310,step
+SetTransformer,400,0.04532414302229881,0.12670284509658813,Validation RMSE,2310,step
+SetTransformer,410,0.04422799125313759,0.12544266879558563,Validation RMSE,2310,step
+SetTransformer,420,0.043262578547000885,0.1242411807179451,Validation RMSE,2310,step
+SetTransformer,430,0.04237668961286545,0.12304321676492691,Validation RMSE,2310,step
+SetTransformer,440,0.04146011546254158,0.12198948115110397,Validation RMSE,2310,step
+SetTransformer,450,0.04070074111223221,0.12097512930631638,Validation RMSE,2310,step
+SetTransformer,460,0.04001457616686821,0.1200767382979393,Validation RMSE,2310,step
+SetTransformer,470,0.03924217075109482,0.11923222243785858,Validation RMSE,2310,step
+SetTransformer,480,0.03862050548195839,0.11850418150424957,Validation RMSE,2310,step
+SetTransformer,490,0.03802329674363136,0.11780910938978195,Validation RMSE,2310,step
+SetTransformer,500,0.03741256892681122,0.11713574826717377,Validation RMSE,2310,step
+SetTransformer,510,0.036836881190538406,0.11648359149694443,Validation RMSE,2310,step
+SetTransformer,520,0.03632120415568352,0.1159367486834526,Validation RMSE,2310,step
+SetTransformer,530,0.03583410009741783,0.11536254733800888,Validation RMSE,2310,step
+SetTransformer,540,0.03533666953444481,0.11479648947715759,Validation RMSE,2310,step
+SetTransformer,550,0.03488661348819733,0.11431080847978592,Validation RMSE,2310,step
+SetTransformer,560,0.034415923058986664,0.11383117735385895,Validation RMSE,2310,step
+SetTransformer,570,0.03399290889501572,0.11346951127052307,Validation RMSE,2310,step
+SetTransformer,580,0.03352493792772293,0.1130547970533371,Validation RMSE,2310,step
+SetTransformer,590,0.033186573535203934,0.11273321509361267,Validation RMSE,2310,step
+SetTransformer,600,0.0327162928879261,0.11234026402235031,Validation RMSE,2310,step
+SetTransformer,610,0.03238682448863983,0.11198227852582932,Validation RMSE,2310,step
+SetTransformer,620,0.03196992352604866,0.111710324883461,Validation RMSE,2310,step
+SetTransformer,630,0.03165101259946823,0.11138776689767838,Validation RMSE,2310,step
+SetTransformer,640,0.03125305473804474,0.1111331433057785,Validation RMSE,2310,step
+SetTransformer,650,0.031010111793875694,0.11081957817077637,Validation RMSE,2310,step
+SetTransformer,660,0.030622078105807304,0.11052238196134567,Validation RMSE,2310,step
+SetTransformer,670,0.030256986618041992,0.110219307243824,Validation RMSE,2310,step
+SetTransformer,680,0.029972819611430168,0.11002271622419357,Validation RMSE,2310,step
+SetTransformer,690,0.029618967324495316,0.10982498526573181,Validation RMSE,2310,step
+SetTransformer,700,0.0293586365878582,0.10966147482395172,Validation RMSE,2310,step
+SetTransformer,710,0.029014533385634422,0.10943984985351562,Validation RMSE,2310,step
+SetTransformer,720,0.028715576976537704,0.10916721075773239,Validation RMSE,2310,step
+SetTransformer,730,0.028490973636507988,0.10902006924152374,Validation RMSE,2310,step
+SetTransformer,740,0.028193753212690353,0.10884293168783188,Validation RMSE,2310,step
+SetTransformer,750,0.027858052402734756,0.10872077941894531,Validation RMSE,2310,step
+SetTransformer,760,0.027613205835223198,0.10851640999317169,Validation RMSE,2310,step
+SetTransformer,770,0.02737664245069027,0.10832887887954712,Validation RMSE,2310,step
+SetTransformer,780,0.02714463323354721,0.10820255428552628,Validation RMSE,2310,step
+SetTransformer,790,0.026843830943107605,0.10802870988845825,Validation RMSE,2310,step
+SetTransformer,800,0.02655094489455223,0.10787025094032288,Validation RMSE,2310,step
+SetTransformer,810,0.026298440992832184,0.10772499442100525,Validation RMSE,2310,step
+SetTransformer,820,0.026035169139504433,0.10757268965244293,Validation RMSE,2310,step
+SetTransformer,830,0.025784319266676903,0.107423335313797,Validation RMSE,2310,step
+SetTransformer,840,0.025562124326825142,0.10729006677865982,Validation RMSE,2310,step
+SetTransformer,850,0.02525332383811474,0.10710632055997849,Validation RMSE,2310,step
+SetTransformer,860,0.025044871494174004,0.10699990391731262,Validation RMSE,2310,step
+SetTransformer,870,0.024822453036904335,0.10683752596378326,Validation RMSE,2310,step
+SetTransformer,880,0.02451830543577671,0.10670514404773712,Validation RMSE,2310,step
+SetTransformer,890,0.024297311902046204,0.10658853501081467,Validation RMSE,2310,step
+SetTransformer,900,0.023981893435120583,0.10643559694290161,Validation RMSE,2310,step
+SetTransformer,910,0.023798268288373947,0.1062828078866005,Validation RMSE,2310,step
+SetTransformer,920,0.023568078875541687,0.1061738133430481,Validation RMSE,2310,step
+SetTransformer,930,0.023315615952014923,0.10605286806821823,Validation RMSE,2310,step
+SetTransformer,940,0.023022448644042015,0.10598687082529068,Validation RMSE,2310,step
+SetTransformer,950,0.022847307845950127,0.10587513446807861,Validation RMSE,2310,step
+SetTransformer,960,0.022525858134031296,0.10568226128816605,Validation RMSE,2310,step
+SetTransformer,970,0.022309280931949615,0.10555379837751389,Validation RMSE,2310,step
+SetTransformer,980,0.022113770246505737,0.10550045967102051,Validation RMSE,2310,step
+SetTransformer,990,0.021803466603159904,0.10542941838502884,Validation RMSE,2310,step
+SetTransformer,1000,0.021552609279751778,0.10529132932424545,Validation RMSE,2310,step
+SetTransformer,1010,0.02135271020233631,0.10516875237226486,Validation RMSE,2310,step
+SetTransformer,1020,0.02109288051724434,0.10511576384305954,Validation RMSE,2310,step
+SetTransformer,1030,0.020899102091789246,0.10500197857618332,Validation RMSE,2310,step
+SetTransformer,1040,0.020666444674134254,0.10488108545541763,Validation RMSE,2310,step
+SetTransformer,1050,0.020461807027459145,0.10474305599927902,Validation RMSE,2310,step
+SetTransformer,1060,0.020219964906573296,0.10468333214521408,Validation RMSE,2310,step
+SetTransformer,1070,0.020048070698976517,0.10463055968284607,Validation RMSE,2310,step
+SetTransformer,1080,0.01975931040942669,0.10451459884643555,Validation RMSE,2310,step
+SetTransformer,1090,0.01956222578883171,0.10447197407484055,Validation RMSE,2310,step
+SetTransformer,1100,0.019350439310073853,0.10426046699285507,Validation RMSE,2310,step
+SetTransformer,1110,0.019123028963804245,0.10424625873565674,Validation RMSE,2310,step
+SetTransformer,1120,0.018953150138258934,0.10419971495866776,Validation RMSE,2310,step
+SetTransformer,1130,0.018748510628938675,0.10408564656972885,Validation RMSE,2310,step
+SetTransformer,1140,0.018482547253370285,0.10395976155996323,Validation RMSE,2310,step
+SetTransformer,1150,0.018310511484742165,0.10389170050621033,Validation RMSE,2310,step
+SetTransformer,1160,0.018127799034118652,0.10388752073049545,Validation RMSE,2310,step
+SetTransformer,1170,0.017932305112481117,0.10374846309423447,Validation RMSE,2310,step
+SetTransformer,1180,0.017688250169157982,0.10377239435911179,Validation RMSE,2310,step
+SetTransformer,1190,0.017504634335637093,0.10364736616611481,Validation RMSE,2310,step
+SetTransformer,1200,0.017344629392027855,0.10360143333673477,Validation RMSE,2310,step
+SetTransformer,1210,0.01715981215238571,0.10353215783834457,Validation RMSE,2310,step
+SetTransformer,1220,0.017031515017151833,0.10346528142690659,Validation RMSE,2310,step
+SetTransformer,1230,0.016772251576185226,0.10338249057531357,Validation RMSE,2310,step
+SetTransformer,1240,0.016627250239253044,0.10328708589076996,Validation RMSE,2310,step
+SetTransformer,1250,0.01638057641685009,0.10324666649103165,Validation RMSE,2310,step
+SetTransformer,1260,0.01623731665313244,0.10317712277173996,Validation RMSE,2310,step
+SetTransformer,1270,0.016020020470023155,0.10308384150266647,Validation RMSE,2310,step
+SetTransformer,1280,0.01586834155023098,0.10303397476673126,Validation RMSE,2310,step
+SetTransformer,1290,0.015741657465696335,0.10297590494155884,Validation RMSE,2310,step
+SetTransformer,1300,0.01552638504654169,0.10295248031616211,Validation RMSE,2310,step
+SetTransformer,1310,0.015372257679700851,0.10293198376893997,Validation RMSE,2310,step
+SetTransformer,1320,0.015275638550519943,0.1028924286365509,Validation RMSE,2310,step
+SetTransformer,1330,0.015108992345631123,0.1028377115726471,Validation RMSE,2310,step
+SetTransformer,1340,0.014922495931386948,0.10280756652355194,Validation RMSE,2310,step
+SetTransformer,1350,0.014730122871696949,0.10270313918590546,Validation RMSE,2310,step
+SetTransformer,1360,0.014609087258577347,0.10274022072553635,Validation RMSE,2310,step
+SetTransformer,1370,0.01445357222110033,0.10262178629636765,Validation RMSE,2310,step
+SetTransformer,1380,0.014269835315644741,0.10260859876871109,Validation RMSE,2310,step
+SetTransformer,1390,0.014230170287191868,0.10255353897809982,Validation RMSE,2310,step
+SetTransformer,1400,0.01403120532631874,0.1025552749633789,Validation RMSE,2310,step
+SetTransformer,1410,0.01391269825398922,0.10253635793924332,Validation RMSE,2310,step
+SetTransformer,1420,0.013788728974759579,0.10248438268899918,Validation RMSE,2310,step
+SetTransformer,1430,0.013685333542525768,0.10245123505592346,Validation RMSE,2310,step
+SetTransformer,1440,0.013669779524207115,0.10238432884216309,Validation RMSE,2310,step
+SetTransformer,1450,0.013484947383403778,0.10234472155570984,Validation RMSE,2310,step
+SetTransformer,1460,0.013276402838528156,0.10229796916246414,Validation RMSE,2310,step
+SetTransformer,1470,0.013119085691869259,0.10223007202148438,Validation RMSE,2310,step
+SetTransformer,1480,0.01307770423591137,0.10224388539791107,Validation RMSE,2310,step
+SetTransformer,1490,0.012861226685345173,0.10218751430511475,Validation RMSE,2310,step
+SetTransformer,1500,0.012840058654546738,0.10213309526443481,Validation RMSE,2310,step
+SetTransformer,1510,0.012729158625006676,0.1021282896399498,Validation RMSE,2310,step
+SetTransformer,1520,0.012620053254067898,0.10204664617776871,Validation RMSE,2310,step
+SetTransformer,1530,0.012528745457530022,0.10206516087055206,Validation RMSE,2310,step
+SetTransformer,1540,0.012398133985698223,0.10202641040086746,Validation RMSE,2310,step
+SetTransformer,1550,0.012304164469242096,0.10201908648014069,Validation RMSE,2310,step
+SetTransformer,1560,0.012178522534668446,0.10195274651050568,Validation RMSE,2310,step
+SetTransformer,1570,0.012049789540469646,0.10192471742630005,Validation RMSE,2310,step
+SetTransformer,1580,0.011927325278520584,0.10192845016717911,Validation RMSE,2310,step
+SetTransformer,1590,0.01194299291819334,0.10187036544084549,Validation RMSE,2310,step
+SetTransformer,1600,0.011833340860903263,0.10182464122772217,Validation RMSE,2310,step
+SetTransformer,1610,0.011579952202737331,0.10179480910301208,Validation RMSE,2310,step
+SetTransformer,1620,0.011595708318054676,0.10182169824838638,Validation RMSE,2310,step
+SetTransformer,1630,0.011495843529701233,0.10170388966798782,Validation RMSE,2310,step
+SetTransformer,1640,0.011416051536798477,0.10175342857837677,Validation RMSE,2310,step
+SetTransformer,1650,0.011331667192280293,0.10167847573757172,Validation RMSE,2310,step
+SetTransformer,1660,0.011160659603774548,0.10165353864431381,Validation RMSE,2310,step
+SetTransformer,1670,0.011072523891925812,0.10164951533079147,Validation RMSE,2310,step
+SetTransformer,1680,0.010933570563793182,0.1016312912106514,Validation RMSE,2310,step
+SetTransformer,1690,0.010888084769248962,0.10156133770942688,Validation RMSE,2310,step
+SetTransformer,1700,0.010741733945906162,0.10155938565731049,Validation RMSE,2310,step
+SetTransformer,1710,0.010630609467625618,0.10155349224805832,Validation RMSE,2310,step
+SetTransformer,1720,0.010590149089694023,0.10152274370193481,Validation RMSE,2310,step
+SetTransformer,1730,0.010538925416767597,0.10146771371364594,Validation RMSE,2310,step
+SetTransformer,1740,0.010472861118614674,0.1014934703707695,Validation RMSE,2310,step
+SetTransformer,1750,0.010361526161432266,0.10153079032897949,Validation RMSE,2310,step
+SetTransformer,1760,0.010356597602367401,0.10143116116523743,Validation RMSE,2310,step
+SetTransformer,1770,0.0102104302495718,0.10140866041183472,Validation RMSE,2310,step
+SetTransformer,1780,0.010092776268720627,0.10138535499572754,Validation RMSE,2310,step
+SetTransformer,1790,0.009986307471990585,0.10139676183462143,Validation RMSE,2310,step
+SetTransformer,1800,0.009916991926729679,0.10134588927030563,Validation RMSE,2310,step
+SetTransformer,1810,0.009852586314082146,0.10129161924123764,Validation RMSE,2310,step
+SetTransformer,1820,0.009737337939441204,0.10129848122596741,Validation RMSE,2310,step
+SetTransformer,1830,0.00968764815479517,0.10131965577602386,Validation RMSE,2310,step
+SetTransformer,1840,0.009540092200040817,0.10129226744174957,Validation RMSE,2310,step
+SetTransformer,1850,0.00966856349259615,0.10126253217458725,Validation RMSE,2310,step
+SetTransformer,1860,0.009469499811530113,0.10119456052780151,Validation RMSE,2310,step
+SetTransformer,1870,0.00934223085641861,0.1012631431221962,Validation RMSE,2310,step
+SetTransformer,1880,0.009306221269071102,0.10127643495798111,Validation RMSE,2310,step
+SetTransformer,1890,0.009176930412650108,0.10120224952697754,Validation RMSE,2310,step
+SetTransformer,1900,0.009080166928470135,0.10122179239988327,Validation RMSE,2310,step
+SetTransformer,1910,0.009024880826473236,0.1011945828795433,Validation RMSE,2310,step
+SetTransformer,1920,0.008984672836959362,0.10117721557617188,Validation RMSE,2310,step
+SetTransformer,1930,0.009058723226189613,0.10115420073270798,Validation RMSE,2310,step
+SetTransformer,1940,0.008858605287969112,0.10112268477678299,Validation RMSE,2310,step
+SetTransformer,1950,0.008813039399683475,0.10109557211399078,Validation RMSE,2310,step
+SetTransformer,1960,0.008738284930586815,0.10101943463087082,Validation RMSE,2310,step
+SetTransformer,1970,0.008654743432998657,0.10099728405475616,Validation RMSE,2310,step
+SetTransformer,1980,0.00868009589612484,0.10105809569358826,Validation RMSE,2310,step
+SetTransformer,1990,0.008439209312200546,0.10104822367429733,Validation RMSE,2310,step
+SetTransformer,2000,0.008482594974339008,0.10098794847726822,Validation RMSE,2310,step
+SetTransformer,2010,0.008365491405129433,0.10098419338464737,Validation RMSE,2310,step
+SetTransformer,2020,0.008395373821258545,0.10103461891412735,Validation RMSE,2310,step
+SetTransformer,2030,0.008350515738129616,0.1009678915143013,Validation RMSE,2310,step
+SetTransformer,2040,0.00817184243351221,0.10100489109754562,Validation RMSE,2310,step
+SetTransformer,2050,0.008124697022140026,0.10099297761917114,Validation RMSE,2310,step
+SetTransformer,2060,0.008111763745546341,0.10093346238136292,Validation RMSE,2310,step
+SetTransformer,2070,0.007947826758027077,0.10089121758937836,Validation RMSE,2310,step
+SetTransformer,2080,0.008031239733099937,0.1009148582816124,Validation RMSE,2310,step
+SetTransformer,2090,0.0077664852142333984,0.10091730952262878,Validation RMSE,2310,step
+SetTransformer,2100,0.007835599593818188,0.1009126827120781,Validation RMSE,2310,step
+SetTransformer,2110,0.007645821198821068,0.10084468871355057,Validation RMSE,2310,step
+SetTransformer,2120,0.007713161408901215,0.10085559636354446,Validation RMSE,2310,step
+SetTransformer,2130,0.007614122238010168,0.10086148977279663,Validation RMSE,2310,step
+SetTransformer,2140,0.007499827537685633,0.10084522515535355,Validation RMSE,2310,step
+SetTransformer,2150,0.0074037653394043446,0.10084088891744614,Validation RMSE,2310,step
+SetTransformer,2160,0.007418961264193058,0.10078763216733932,Validation RMSE,2310,step
+SetTransformer,2170,0.0072929393500089645,0.10083479434251785,Validation RMSE,2310,step
+SetTransformer,2180,0.007320782169699669,0.10080601274967194,Validation RMSE,2310,step
+SetTransformer,2190,0.007327388972043991,0.10082309693098068,Validation RMSE,2310,step
+SetTransformer,2200,0.0071929870173335075,0.10079216957092285,Validation RMSE,2310,step
+SetTransformer,2210,0.007064394652843475,0.10078462958335876,Validation RMSE,2310,step
+SetTransformer,2220,0.007109415717422962,0.10074052214622498,Validation RMSE,2310,step
+SetTransformer,2230,0.006967684254050255,0.10070639848709106,Validation RMSE,2310,step
+SetTransformer,2240,0.006935579236596823,0.10076836496591568,Validation RMSE,2310,step
+SetTransformer,2250,0.006820516660809517,0.10076689720153809,Validation RMSE,2310,step
+SetTransformer,2260,0.0067243981175124645,0.10072050243616104,Validation RMSE,2310,step
+SetTransformer,2270,0.006732350215315819,0.10070006549358368,Validation RMSE,2310,step
+SetTransformer,2280,0.006707283202558756,0.10072734206914902,Validation RMSE,2310,step
+SetTransformer,2290,0.006609917152673006,0.1007055938243866,Validation RMSE,2310,step
+SetTransformer,2300,0.006562172435224056,0.1006666049361229,Validation RMSE,2310,step
+SetTransformer,2310,0.006422432605177164,0.10064693540334702,Validation RMSE,2310,step
+SetTransformer,2320,0.006361271720379591,0.10071110725402832,Validation RMSE,2310,step
+SetTransformer,2330,0.006414156407117844,0.10065280646085739,Validation RMSE,2310,step
+SetTransformer,2340,0.00627192622050643,0.10070038586854935,Validation RMSE,2310,step
+SetTransformer,2350,0.00620376318693161,0.10065648704767227,Validation RMSE,2310,step
+SetTransformer,2360,0.006148054264485836,0.10067924857139587,Validation RMSE,2310,step
+SetTransformer,2370,0.006236563436686993,0.10067129135131836,Validation RMSE,2310,step
+SetTransformer,2380,0.0060926941223442554,0.10065409541130066,Validation RMSE,2310,step
+SetTransformer,2390,0.005939471069723368,0.10065173357725143,Validation RMSE,2310,step
+SetTransformer,2400,0.005955058615654707,0.10067000985145569,Validation RMSE,2310,step
+SetTransformer,2410,0.005898527335375547,0.10064767301082611,Validation RMSE,2310,step

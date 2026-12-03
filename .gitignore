@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mpl-cache/
+.venv/
+.DS_Store
+learning-curve.png
+/work/
+/runs/
+/external/
+/baseline-runs/
+/upstream/
+.env
+*.pt
+*.ckpt

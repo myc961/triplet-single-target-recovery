@@ -1,0 +1,15 @@
+中文图注
+
+图 1　从组合扰动细胞中还原单靶效应。使用 GSE211862 中 48 小时的小鼠胚胎成纤维细胞（重复 1）。a，以 Myod1 为待还原靶点。SAMS-VAE 从对照、其余两个单靶、三种双靶和一种三靶条件学习不同组合共享的扰动效应。训练和验证均隐藏全部 Myod1 单靶细胞。图中细胞轮廓和潜在维度为示意。b，分别隐藏 Ascl1、Myod1 和 Pou5f1 的单靶观测，每轮独立拟合，在固定留出的该靶单扰动细胞上检验。逐靶的 2,000 基因 ATE-Pearson 为 0.8017、0.8380 和 −0.0504。c，每个点代表 Myod1 测试中的一个基因。实测平均扰动效应（ATE）由 142 个留出 Myod1 单靶细胞与 423 个同批训练对照细胞的归一化 log1p 表达均值之差得到。方形标出按实测效应绝对值选出的 20 个基因，斜虚线表示预测与实测相等。该折中，20 个基因的变化方向均正确，但预测绝对幅度均偏小。文中 48 次实验的比较请结合双数据集总图。
+
+English legend
+
+Figure 1. Recovering a single-target response from multi-target cells. Mouse embryonic fibroblasts were profiled at 48 h (GSE211862, replicate 1). (a) Myod1 is the held-out target in the illustrated rotation. SAMS-VAE learns shared perturbation effects from controls, the two partner singles, all three pairs and the triple. All Myod1-only cells are excluded during fitting and validation. Cells and latent dimensions are schematic. (b) A separate model is fitted for each held-out single target. Across the 2,000 evaluated genes in each rotation, Pearson correlations between predicted and measured average treatment effects (ATEs) are 0.8017 for Ascl1, 0.8380 for Myod1 and −0.0504 for Pou5f1. (c) Each point is a gene in the Myod1 evaluation. Measured effects are differences in mean library-normalized log1p expression between 142 held-out Myod1-only cells and 423 batch-matched training controls. Squares identify the 20 genes with the largest absolute measured effects. The dashed line indicates exact agreement. For all 20 genes, the model recovered the direction but underestimated the absolute magnitude of the change. This panel illustrates one rotation; the accompanying overview covers all 48 evaluations.
+
+图形参考与软件
+
+Bereket & Karaletsos, NeurIPS 2023. SAMS-VAE 原文图 1、3、4 及 Norman 官方绘图笔记本。https://proceedings.neurips.cc/paper_files/paper/2023/file/0001ca33ba34ce0351e4612b744b3936-Paper-Conference.pdf
+https://github.com/insitro/sams-vae/blob/10d781c9595b38e434f00b5670c1deb15ffaf632/paper/experiments/norman_ood/figures.ipynb
+Roohani et al., Nature Biotechnology, GEARS 图 2，按基因将实测与预测对应展示。https://www.nature.com/articles/s41587-023-01905-6#Fig2
+Yao et al., Nature Biotechnology, compressed Perturb-seq 图 1，将混合扰动的测量和效应恢复并列呈现。https://www.nature.com/articles/s41587-023-01964-9#Fig1
+本组图的源数据均为本地实验。主图与设计图使用原生 SVG 对象，其他结果图使用 Matplotlib。工作流使用 academic-diagram 与 scientific-visualization 技能；后者所属技能库见 Kassis T., Agarwal V., He Y., Patel D., Brueckner A. M. (2026), Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents. https://doi.org/10.48550/arXiv.2609.00065
