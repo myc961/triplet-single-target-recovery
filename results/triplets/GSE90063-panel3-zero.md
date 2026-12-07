@@ -2,7 +2,7 @@
 
 本组的三个靶点为 **Nfkb1、Spi1、Stat1**，每个靶点轮流作为一次预测目标。点模型表里的靶点名可打开该次训练与验证曲线。粗体行是上面三行未取整分数的等权算术平均，四项指标均越高越好。
 
-[切换到同一组合的少测 10%](GSE90063-panel3-few10.md) · [其他三靶组合](README.md) · [四组汇总与指标定义](../README.md) · [未取整数据](scores_by_triplet.csv)
+[切换到同一组合的少测 10%](GSE90063-panel3-few10.md) · [其他三靶组合](README.md) · [四组汇总](../README.md) · [指标和基线公式（含负分实例）](../formulas.md) · [未取整数据](scores_by_triplet.csv)
 
 ## 模型
 

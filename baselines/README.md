@@ -15,6 +15,8 @@ python baselines/run.py --prepared work --panel 1 --case GSE211862_Myod1 --out b
 
 ## 基线使用哪些细胞？
 
+[六条基线的逐基因计算式与批次权重](../results/formulas.md)列出了各条差分怎样组合，以及实测单靶答案怎样计算。
+
 | 名称 | 使用的训练信号 |
 |---|---|
 | Zero | 每个基因的预测效应为零。常数向量的 Pearson 无定义。 |

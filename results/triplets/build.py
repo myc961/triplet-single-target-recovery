@@ -78,7 +78,8 @@ def build():
                 lines = [f"# {dataset} · 第 {panel} 组三靶 · {budget_label}", "",
                          f"本组的三个靶点为 **{'、'.join(targets)}**，每个靶点轮流作为一次预测目标。点模型表里的靶点名可打开该次训练与验证曲线。粗体行是上面三行未取整分数的等权算术平均，四项指标均越高越好。", "",
                          f"[切换到同一组合的{BUDGETS[other]}]({files[other]}) · "
-                         "[其他三靶组合](README.md) · [四组汇总与指标定义](../README.md) · [未取整数据](scores_by_triplet.csv)"]
+                         "[其他三靶组合](README.md) · [四组汇总](../README.md) · "
+                         "[指标和基线公式（含负分实例）](../formulas.md) · [未取整数据](scores_by_triplet.csv)"]
                 for category, names in (("模型", MODELS), ("简单基线", BASELINES)):
                     lines.extend(["", f"## {category}", "",
                                   "| 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |",
@@ -121,6 +122,7 @@ def build():
             else:
                 assert math.isclose(fmean(values), float(ref[metric]), abs_tol=1e-12, rel_tol=1e-12), (ref, metric)
     index.extend(["", "## 怎样读这组表", "",
+                  "[四项指标和六条基线的公式，以及 SAMS-VAE 的负分实例](../formulas.md)", "",
                   "每个靶点的四项分数都来自该折固定的真实单靶测试细胞。零测隐藏该靶全部单靶训练和验证细胞；少测在候选训练池开放约 10%，两种预算使用同一组测试细胞。Top20 指该次测试中实测绝对效应最大的 20 个基因。", "",
                   "每个三靶组合有三个单靶分数，各占三分之一。四组汇总时，每组再各占四分之一。同一基因可能出现在另一个三靶组合里，表格保留其数据集、组号、预算和搭档信息；跨组合会共享部分细胞，不能把所有靶次当成独立生物重复。", "",
                   "16 张分表共含 480 条模型评分、264 条基线评分和 248 行组均值。网页保留四位小数，CSV 保留逐靶原始数值精度及未取整组均值。缺失或未定义的分数在网页显示「—」、在 CSV 留空；只要组三靶中有一项指标无法计算，该项三靶平均也留空。", "",

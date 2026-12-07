@@ -47,6 +47,7 @@ ATE 是相对匹配对照的平均表达变化。全基因 Pearson 衡量预测�
 | 判断训练末段是否趋稳、为什么保留这个检查点 | [选点依据、停训原因及逐次核验](learning-curves/selection/README.md) |
 | 查看每种方法实际改了什么、为什么要改，以及怎样从组合预测单靶 | [十法适配对照说明](training/ADAPTATIONS.md) |
 | 从发布的预测向量重新计算分数 | [指标复算脚本](results/verify_scores.py) |
+| 查四项指标和六条基线的公式，理解负分 | [计算公式与 Nfkb1 实例](results/formulas.md) |
 | 从 GEO 输入恢复三靶子集、固定细胞划分和评估基因 | [数据与划分](protocol/README.md) |
 | 重新训练单个方法、选择预算和数据集 | [十种方法的训练入口与上游依赖](training/README.md) |
 | 从训练细胞重算简单基线 | [基线说明与代码](baselines/README.md) |
