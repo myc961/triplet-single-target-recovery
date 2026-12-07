@@ -38,7 +38,53 @@ def index(path):
     return by_key
 
 
+def audit_perturbed_vae(run, receipt, history):
+    """Recompute the native eligible minimum and verify the original early-stop/cap policy."""
+    points = [(int(r["iteration"]), float(r["training_value"]), float(r["validation_value"])) for r in history]
+    if len(points) != int(run["records"]) or [r[0] for r in points] != list(range(1, len(points) + 1)):
+        raise ValueError(f"Incomplete epochs for {run}")
+    if not all(math.isfinite(v) for _, tr, val in points for v in (tr, val)):
+        raise ValueError(f"Nonfinite loss for {run}")
+    if len(points) < 46 or len(points) > 150:
+        raise ValueError(f"Unexpected recorded training length for {run}")
+    best = None
+    for e, train, val in points[45:]:
+        if best is None or val < best[2]:
+            best = (e, train, val)
+        if e - best[0] >= 20:
+            if e != points[-1][0]:
+                raise ValueError(f"Epochs continue after the registered early stop: {run}")
+            break
+    selected, train_selected, val_selected = best
+    end, train_end, val_end = points[-1]
+    waiting = end - selected
+    if selected != int(run["selected"]) or end != int(run["last_recorded"]):
+        raise ValueError(f"Recorded loss does not recover the selected checkpoint: {run}")
+    if (selected, end) != (int(receipt["selected"]), int(receipt["stopped"])):
+        raise ValueError(f"Checkpoint receipt disagrees with scalar history: {run}")
+    expected = "patience" if waiting >= 20 else "max_epochs" if end == 150 else None
+    original = receipt["original_stop"]
+    normalized = {"patience":"patience", "max_epochs":"max_epochs", "maximum_epochs":"max_epochs"}.get(original)
+    if expected is None or normalized != expected:
+        raise ValueError(f"Actual stop is inconsistent with the protocol: {original}, {end}, {waiting}")
+    if int(receipt["validation_checks_recorded"]) != len(points) or int(receipt["checks_since_material_improvement_recorded"]) != waiting:
+        raise ValueError(f"Wrong validation check count: {run}")
+    tail = [x[2] for x in points[-5:]]
+    raw = min(points, key=lambda x:x[2])
+    return {**{field:run[field] for field in ("dataset","panel","target","budget","method")},
+            "origin":receipt["origin"], "unit":"epoch", "validation_field":"validation_loss", "direction":"min",
+            "selected":selected, "last_recorded":end, "selected_validation":val_selected, "final_validation":val_end,
+            "first_validation":points[0][2], "raw_optimum_position":raw[0], "raw_optimum_value":raw[2],
+            "final_minus_selected_validation":val_end-val_selected, "tail_checks":len(tail),
+            "tail_min_validation":min(tail), "tail_max_validation":max(tail), "training_at_selected":train_selected,
+            "training_at_end":train_end, "validation_check_count":len(points), "last_counted_improvement":selected,
+            "waiting_to_stop":waiting, "required_wait":20, "wait_unit":"eligible_epochs",
+            "final_rule_satisfied":True, "original_stop":original, "archive_stop":receipt["archived_stop"]}
+
+
 def audit(run, receipt, history):
+    if run["method"] == "PerturbedVAE":
+        return audit_perturbed_vae(run, receipt, history)
     method = run["method"]
     points = [(int(r["iteration"]), float(r["validation_value"])) for r in history if r["validation_value"]]
     train = {int(r["iteration"]): float(r["training_value"]) for r in history}
@@ -107,8 +153,8 @@ def render():
     with gzip.open(HERE.parent / "history.csv.gz", "rt", encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream):
             histories[key(row)].append(row)
-    if set(runs) != set(receipts) or set(runs) != set(histories) or len(runs) != 480:
-        raise ValueError("The manifest, stop receipts and training logs must cover the same 480 fits")
+    if set(runs) != set(receipts) or set(runs) != set(histories) or len(runs) != 528:
+        raise ValueError("The manifest, stop receipts and training logs must cover the same 528 fits")
     rows = [audit(runs[k], receipts[k], histories[k]) for k in runs]
     stream = io.StringIO(newline="")
     writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
@@ -127,4 +173,4 @@ if __name__ == "__main__":
         dst.write_bytes(result.encode("utf-8"))
     elif dst.read_text(encoding="utf-8") != result:
         raise SystemExit("The reference CSV differs from the recomputed validation evidence")
-    print("Verified 480 recorded checkpoints and terminal validation rules.")
+    print("Verified 528 recorded checkpoints and terminal validation rules.")

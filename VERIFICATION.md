@@ -2,6 +2,12 @@
 
 This release contains archived results plus the code and frozen inputs needed to inspect them.
 
+## Eleven-method result tables
+
+The result archive includes 48 PerturbedVAE target evaluations across the same frozen folds. Their measured effects match the original archived truth vectors element for element. The score verifier checks 792 target rows, including 528 model rows and 264 baseline rows, and 66 four-triplet summaries. The table builder checks 264 triplet means.
+
+## Original ten-method release checks
+
 | Reproduction check | Scope | Result |
 |---|---|---|
 | Rebuild the published folds from the GEO inputs | Two datasets × four triplets × three targets | All 24 folds matched the archived inputs, including cell labels, split membership and gene order. |
@@ -16,7 +22,7 @@ This release contains archived results plus the code and frozen inputs needed to
 
 The published experimental outputs were produced by the original completed runs. Validation for this release compared their inputs, vectors, scores and histories. An independent full retraining of all 480 runs on a clean machine is a separate experiment.
 
-## Which experiments supply these scores?
+### Which experiments supplied the original ten-method scores?
 
 We compared every published target row against the completed four-triplet experiment archives, matching dataset, triplet, budget, target and method. All 744 prediction vectors and their matched reference vectors agreed element by element across 2,000 genes. All 2,976 metric entries agreed, including 96 undefined Pearson entries. Recalculating the 248 triplet means from unrounded values agreed with the original group tables within 4.5 × 10⁻¹⁶. The 62 four-triplet means agreed within 1.2 × 10⁻¹⁶.
 

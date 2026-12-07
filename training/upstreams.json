@@ -34,5 +34,9 @@
   "CRADLE-VAE": [
     "dmis-lab/CRADLE-VAE",
     "e269dde72944d89e999da57d7a33666fd522bbfa"
+  ],
+  "PerturbedVAE": [
+    "week3ndzZ/PerturbedVAE",
+    "12cf29f4410464c15c142c245b171eed2cca4971"
   ]
 }

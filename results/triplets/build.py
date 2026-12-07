@@ -14,6 +14,7 @@ DATASETS = ("GSE90063", "GSE211862")
 BUDGETS = {"zero": "零测", "few10": "少测 10%"}
 METRICS = ("ate_pearson", "ate_r2", "top20_pearson", "top20_r2")
 MODELS = {
+    "PerturbedVAE": "PerturbedVAE",
     "SAMS-VAE": "SAMS-VAE", "CRADLE-VAE": "CRADLE-VAE", "CellCap": "CellCap",
     "scDisInFact": "scDisInFact", "scLAMBDA": "scLAMBDA", "Scouter": "Scouter",
     "LatentAdditive": "PerturBench LatentAdditive", "SetTransformer": "Set Transformer",
@@ -110,7 +111,7 @@ def build():
                 if budget == "zero":
                     lines.append("零测没有开放目标单靶训练细胞，因此此页包含五条可计算的基线。")
                 pages[files[budget]] = "\n".join(lines)
-    if set(means) != set(groups) or len(rows) != 744 or len(means) != 248 or len(pages) != 16:
+    if set(means) != set(groups) or len(rows) != 792 or len(means) != 264 or len(pages) != 16:
         raise ValueError("Coverage differs from the released design")
     if len(reference) != len({(d, b, m) for d, _, b, m in means}):
         raise ValueError("Summary coverage differs")
@@ -125,8 +126,8 @@ def build():
                   "[四项指标和六条基线的公式，以及 SAMS-VAE 的负分实例](../formulas.md)", "",
                   "每个靶点的四项分数都来自该折固定的真实单靶测试细胞。零测隐藏该靶全部单靶训练和验证细胞；少测在候选训练池开放约 10%，两种预算使用同一组测试细胞。Top20 指该次测试中实测绝对效应最大的 20 个基因。", "",
                   "每个三靶组合有三个单靶分数，各占三分之一。四组汇总时，每组再各占四分之一。同一基因可能出现在另一个三靶组合里，表格保留其数据集、组号、预算和搭档信息；跨组合会共享部分细胞，不能把所有靶次当成独立生物重复。", "",
-                  "16 张分表共含 480 条模型评分、264 条基线评分和 248 行组均值。网页保留四位小数，CSV 保留逐靶原始数值精度及未取整组均值。缺失或未定义的分数在网页显示「—」、在 CSV 留空；只要组三靶中有一项指标无法计算，该项三靶平均也留空。", "",
-                  "[全部 992 行逐靶数据与组均值 CSV](scores_by_triplet.csv) · [原始 744 行逐靶评分](../per_target.csv) · [四组汇总结果](../README.md) · [从预测向量复算四项指标](../verify_scores.py)", "",
+                  "16 张分表共含 528 条模型评分、264 条基线评分和 264 行组均值。网页保留四位小数，CSV 保留逐靶原始数值精度及未取整组均值。缺失或未定义的分数在网页显示「—」、在 CSV 留空；只要组三靶中有一项指标无法计算，该项三靶平均也留空。", "",
+                  "[全部 1056 行逐靶数据与组均值 CSV](scores_by_triplet.csv) · [原始 792 行逐靶评分](../per_target.csv) · [四组汇总结果](../README.md) · [从预测向量复算四项指标](../verify_scores.py)", "",
                   "用 Python 3 在仓库根目录运行以下命令，可重新生成这 16 张分表，并检查每列四组均值是否复原正式汇总表的分数。", "",
                   "```shell", "python results/triplets/build.py", "```"])
     for name, contents in pages.items():

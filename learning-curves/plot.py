@@ -126,7 +126,7 @@ def gallery(runs, jobs, output_dir):
         dataset, panel, target, budget, method = key
         dest = output_dir / "plots" / method / dataset / f"panel{panel}" / f"{target}-{budget}.png"
         tasks.append((run, rows, dest))
-        if key[:4] == EXAMPLE:
+        if key[:4] == EXAMPLE and method != 'PerturbedVAE':
             examples.append((run, rows))
     if jobs == 1:
         for task in tasks:

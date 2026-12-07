@@ -1,6 +1,6 @@
-# 十种方法的三靶轮换训练
+# 十一种方法的三靶轮换训练
 
-运行前可按方法查阅两套数据各自的输入、对照处理、训练适配及其理由；每项说明都附有实现代码。[十种方法与两套数据集的具体改动](ADAPTATIONS.md)
+运行前可按方法查阅两套数据各自的输入、对照处理、训练适配及其理由；每项说明都附有实现代码。[十一种方法与两套数据集的具体改动](ADAPTATIONS.md)
 
 以 GSE211862 第一组的 Myod1 为例。训练使用对照、搭档单靶以及双靶、三靶细胞。零测隐藏 Myod1 的全部单靶训练和验证细胞，少测开放候选训练池中的约 10%。两个预算使用相同的最终测试细胞。每次命令训练一个模型、一个目标、一个预算。将目标换成同组另外两个成员即可完成轮换。
 
@@ -36,14 +36,38 @@ python training/run.py --panel work/panel1 --case GSE211862_Myod1 --budget zero 
 | Scouter | CUDA | 作者 ScouterModel 与方向敏感损失，使用同一套 GenePT 同源向量 | 非目标验证损失，改善阈值 0.001，耐心 5 轮 |
 | SAMS-VAE | CUDA | library-NB、correlated guide、5 个粒子，原负 ELBO | 每 100 更新检查验证损失。至少 100 次检查、耐心 30 次 |
 | CRADLE-VAE | CUDA | 稀疏效应、质量标签及训练内反事实参照；保留数值修复和 float64 损失累加 | 每轮验证损失。至少 50 次检查、耐心 50 次 |
+| PerturbedVAE | 正式拟合使用 CUDA，也可在 CPU 运行 | 三维扰动条件，原生重建、两个 KL 项、状态对齐和稀疏约束，batch 64，Adam 初始学习率 0.0001 | 第 46 轮起取完整系数下非目标验证损失的首次最低值，连续 20 轮无严格改善即停，上限 150 轮 |
 | CellCap | CPU | 作者 50 个反应程序、负二项重建和对抗目标，以真实多靶设计和捕获批次为输入 | 每轮验证重建。至少 50 次检查、耐心 50 次 |
 | scDisInFact | CUDA | 每个靶点独立二值标签，原模型的两段优化；`predict_counts` 查询目标组合 | 每轮验证 NB 重建。至少 101 次检查、耐心 50 次 |
 
-三个集合方法在第 1 步和此后每 10 步检查验证集。四种 VAE 分支的早停以相对改善 `1e-4` 判断是否继续，但检查点按原始验证值的最小值选择。已知单靶 A 的隐藏表达只在最终评分时进入读取路径。各方法的验证量与测试用的 ATE-Pearson 可以不同。[简单基线的定义和复算入口](../baselines/README.md)
+三个集合方法在第 1 步和此后每 10 步检查验证集。SAMS-VAE、CRADLE-VAE、CellCap 和 scDisInFact 的早停以相对改善 `1e-4` 判断是否继续，但检查点按原始验证值的最小值选择。已知单靶 A 的隐藏表达只在最终评分时进入读取路径。各方法的验证量与测试用的 ATE-Pearson 可以不同。[简单基线的定义和复算入口](../baselines/README.md)
+
+## 复现 PerturbedVAE
+
+在同一个冻结三靶组合中，依次把 A、B、C 分别作为待恢复的目标。下例使用已准备的第一组 Myod1 零测数据。把预算换成 `few10` 即可复现同一目标的少测实验。
+
+```shell
+python training/fetch_sources.py --methods PerturbedVAE --to upstream
+python training/run.py --panel work/panel1 --case GSE211862_Myod1 --budget zero --method PerturbedVAE --upstream upstream --out runs --check
+python training/run.py --panel work/panel1 --case GSE211862_Myod1 --budget zero --method PerturbedVAE --upstream upstream --out runs
+```
+
+`--check` 在 CPU 上使用一个真实扰动小批次计算损失和梯度，再运行非目标验证和对照预测，共执行 0 次优化器更新。正式训练优先使用可用的 CUDA 设备。训练每轮记录带退火权重的损失与固定完整权重的验证损失，二者在退火期间采用不同权重。选点之后才读取公开折的目标测试表达。每批 2,500 对预测使用相同的训练对照和相同的随机潜变量，得到只开目标与全关两种状态的平均表达差。输出保存在 `runs/panel1/PerturbedVAE/GSE211862_Myod1/zero/`。[模型和训练参数](pvae_config.json) · [作者源码校验值](pvae_source_hashes.json)
+
+### 同一检查点在 CPU 与 CUDA 上的预测
+
+正式表报告 CUDA 生成的预测。下面两次复核使用同一轮已选权重、同一批训练对照和相同随机种子（19101），在 CPU 上重新生成每批 2,500 对样本。每一折在 CPU 上连续重放两次，全部 2,000 个基因的预测逐项相同。切换计算设备后，即使使用相同种子，抽到的潜变量也可能变化。
+
+| 第 1 组三靶，零测 | 已选轮 | 两设备预测效应向量之间的 Pearson | 对实测的 ATE-Pearson（CUDA / CPU） | 对实测的 Top20 Pearson（CUDA / CPU） |
+| --- | ---: | ---: | ---: | ---: |
+| GSE211862，Ascl1 | 149 | 0.9920 | −0.0065 / 0.0840 | −0.1617 / 0.3367 |
+| GSE90063，Stat3 | 149 | 0.9840 | −0.0023 / −0.0114 | 0.4296 / 0.3756 |
+
+第三列比较 CPU 与 CUDA 生成的预测。后两列分别将预测与相同的实测效应比较。两个目标的全基因预测与实测相关性都较弱。在 Ascl1 上，换设备后 Top20 Pearson 跨过了零，因此这一折对强效基因方向的判断依赖具体的生成结果。
 
 ## 上游代码与运行环境
 
-`fetch_sources.py` 按固定的上游 Git 提交检出所需模型。已有目录会检查提交号以及受版本控制的文件是否与该提交一致。仓库保存本项目的训练循环、数据接口、提前停止和生成预测的适配代码，上游源码保留在各作者的仓库及许可证下。[九个上游仓库及精确版本](upstreams.json)
+`fetch_sources.py` 按固定的上游 Git 提交检出所需模型。已有目录会检查提交号以及受版本控制的文件是否与该提交一致。仓库保存本项目的训练循环、数据接口、提前停止和生成预测的适配代码，上游源码保留在各作者的仓库及许可证下。[十个上游仓库及精确版本](upstreams.json)
 
 实测环境为 Python 3.9.25、PyTorch 2.8.0、torchvision 0.23.0；GPU 使用 CUDA 12.8 对应构建。基础包见 `requirements.txt`。CellCap、CRADLE-VAE 和 SAMS-VAE 所用的单细胞与变分模型依赖见 `requirements-vae.txt`。建议分虚拟环境安装。GPU 环境先安装配套的 torch 和 torchvision，然后安装需求文件。此次发布在原实验环境验证代码和模型，尚未在全新虚拟环境逐种验证安装。[基础依赖](requirements.txt) · [VAE 依赖](requirements-vae.txt)
 

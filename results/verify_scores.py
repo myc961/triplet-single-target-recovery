@@ -57,7 +57,7 @@ def compare(observed, reference, label):
 
 def recalculate():
     rows = read("per_target.csv")
-    if len(rows) != 744 or len({tuple(r[k] for k in KEYS) for r in rows}) != len(rows):
+    if len(rows) != 792 or len({tuple(r[k] for k in KEYS) for r in rows}) != len(rows):
         raise ValueError("Incomplete or duplicated row keys")
     groups = defaultdict(lambda: defaultdict(list))
     for dataset in SETS:
@@ -79,7 +79,7 @@ def recalculate():
                 group = (dataset, row["budget"], row["method"])
                 groups[group][row["panel"]].append(actual)
     reference = read("summary.csv")
-    if len(groups) != 62 or len(reference) != 62:
+    if len(groups) != 66 or len(reference) != 66:
         raise ValueError("Unexpected number of aggregate rows")
     for row in reference:
         key = tuple(row[k] for k in ("dataset", "budget", "method"))
@@ -108,7 +108,7 @@ def main():
         write(args.write_to / "recalculated_per_target.csv", rows)
         write(args.write_to / "recalculated_summary.csv", summaries)
     origins = Counter(r["origin"] for r in rows)
-    print(f"Verified {len(rows)} target-level rows (480 model, {origins['baseline']} baseline) and {len(summaries)} macro rows.")
+    print(f"Verified {len(rows)} target-level rows ({len(rows) - origins['baseline']} model, {origins['baseline']} baseline) and {len(summaries)} macro rows.")
 
 
 if __name__ == "__main__":

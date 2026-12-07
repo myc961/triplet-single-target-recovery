@@ -51,6 +51,8 @@ def main():
         dest=cache/var; dest.mkdir(parents=True,exist_ok=True);os.environ[var]=str(dest)
     if a.method in ("scLAMBDA","CellCap","NAM","SetTransformer","JanossyPooling","LatentAdditive"):
         os.environ["CUDA_VISIBLE_DEVICES"]="-1"
+    if a.method == "PerturbedVAE" and a.check:
+        os.environ["CUDA_VISIBLE_DEVICES"] = "-1"
     import numpy as np
     import torch
     import benchdata
@@ -66,6 +68,14 @@ def main():
         import priors
         adapter=__import__("sclambda_adapter" if a.method=="scLAMBDA" else "scouter_adapter")
         def fit(): priors.run(a.method,a.case,a.budget)
+    elif a.method=="PerturbedVAE":
+        from fit_pvae import fit as fit_perturbedvae
+        device = "cpu" if a.check or not torch.cuda.is_available() else "cuda"
+        torch.set_num_threads(2)
+        torch.set_num_interop_threads(1)
+        def fit():
+            fit_perturbedvae(panel, a.case, a.budget, a.upstream.resolve()/a.method,
+                             output/a.method/a.case/a.budget, device, check=a.check)
     else:
         torch.set_num_threads(2);torch.set_num_interop_threads(1)
         if a.method=="CellCap":
@@ -91,6 +101,8 @@ def main():
             prepared=adapter.Fit(a.method,a.case,a.budget)
             assert len(prepared.emb)==3
             model=adapter.MODELS[a.method](prepared)
+        if a.method=="PerturbedVAE":
+            fit()
         if a.method=="SAMS-VAE":
             sys.path.insert(0,str(a.upstream.resolve()/a.method))
             from sams_vae.models.sams_vae import SAMSVAEModel,SAMSVAECorrelatedNormalGuide

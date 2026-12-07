@@ -8,6 +8,10 @@
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
 |---|---|---:|---:|---:|---:|
+| PerturbedVAE | [Nfkb1](../../learning-curves/plots/PerturbedVAE/GSE90063/panel3/Nfkb1-zero.png) | 0.0372 | -0.1441 | 0.3051 | -0.4273 |
+|  | [Spi1](../../learning-curves/plots/PerturbedVAE/GSE90063/panel3/Spi1-zero.png) | 0.0329 | -0.0471 | -0.1323 | -0.4916 |
+|  | [Stat1](../../learning-curves/plots/PerturbedVAE/GSE90063/panel3/Stat1-zero.png) | -0.0872 | -0.0762 | -0.5764 | -0.1871 |
+|  | **三靶平均** | **-0.0057** | **-0.0891** | **-0.1345** | **-0.3687** |
 | SAMS-VAE | [Nfkb1](../../learning-curves/plots/SAMS-VAE/GSE90063/panel3/Nfkb1-zero.png) | 0.3380 | 0.0174 | 0.3666 | -0.4156 |
 |  | [Spi1](../../learning-curves/plots/SAMS-VAE/GSE90063/panel3/Spi1-zero.png) | 0.2921 | 0.0200 | 0.5449 | -0.3957 |
 |  | [Stat1](../../learning-curves/plots/SAMS-VAE/GSE90063/panel3/Stat1-zero.png) | 0.2549 | -0.1185 | 0.2299 | -0.0397 |
