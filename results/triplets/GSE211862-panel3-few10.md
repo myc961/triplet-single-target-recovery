@@ -7,7 +7,7 @@
 ## 模型
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | SAMS-VAE | [Hnf1a](../../learning-curves/plots/SAMS-VAE/GSE211862/panel3/Hnf1a-few10.png) | 0.5710 | 0.0745 | 0.8253 | 0.3341 |
 |  | [Myod1](../../learning-curves/plots/SAMS-VAE/GSE211862/panel3/Myod1-few10.png) | 0.8044 | 0.4465 | 0.7886 | -0.7975 |
 |  | [Pou5f1](../../learning-curves/plots/SAMS-VAE/GSE211862/panel3/Pou5f1-few10.png) | 0.0628 | -0.4141 | 0.3792 | -0.3077 |
@@ -52,7 +52,7 @@
 ## 简单基线
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | 训练条件平均效应 | Hnf1a | 0.3087 | -1.3453 | 0.6926 | -0.2592 |
 |  | Myod1 | 0.9339 | 0.6903 | 0.9837 | 0.1149 |
 |  | Pou5f1 | -0.0658 | -7.4548 | 0.3464 | -3.2918 |

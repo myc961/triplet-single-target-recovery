@@ -82,7 +82,7 @@ def build():
                 for category, names in (("模型", MODELS), ("简单基线", BASELINES)):
                     lines.extend(["", f"## {category}", "",
                                   "| 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |",
-                                  "|---|---|---:|---:|---:|"])
+                                  "|---|---|" + "---:|" * len(METRICS)])
                     for method, label in names.items():
                         if method == "ObservedFewMean" and budget == "zero":
                             continue

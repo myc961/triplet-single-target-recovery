@@ -7,7 +7,7 @@
 ## 模型
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | SAMS-VAE | [Nfkb1](../../learning-curves/plots/SAMS-VAE/GSE90063/panel2/Nfkb1-zero.png) | 0.3701 | 0.0196 | 0.5909 | -0.2153 |
 |  | [Rel](../../learning-curves/plots/SAMS-VAE/GSE90063/panel2/Rel-zero.png) | 0.3654 | 0.0797 | 0.4986 | 0.1482 |
 |  | [Stat1](../../learning-curves/plots/SAMS-VAE/GSE90063/panel2/Stat1-zero.png) | 0.1833 | -0.2896 | 0.0623 | -0.1799 |
@@ -52,7 +52,7 @@
 ## 简单基线
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | 训练条件平均效应 | Nfkb1 | 0.7451 | 0.3983 | 0.9314 | 0.8547 |
 |  | Rel | 0.5545 | -0.6864 | 0.8956 | 0.6114 |
 |  | Stat1 | 0.6165 | -0.3768 | 0.8869 | 0.4176 |

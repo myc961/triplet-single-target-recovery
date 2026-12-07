@@ -7,7 +7,7 @@
 ## 模型
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | SAMS-VAE | [Ascl1](../../learning-curves/plots/SAMS-VAE/GSE211862/panel1/Ascl1-zero.png) | 0.8017 | 0.5784 | 0.9328 | 0.6371 |
 |  | [Myod1](../../learning-curves/plots/SAMS-VAE/GSE211862/panel1/Myod1-zero.png) | 0.8380 | 0.5565 | 0.8358 | -0.2947 |
 |  | [Pou5f1](../../learning-curves/plots/SAMS-VAE/GSE211862/panel1/Pou5f1-zero.png) | -0.0504 | -0.7010 | 0.1805 | -0.6163 |
@@ -52,7 +52,7 @@
 ## 简单基线
 
 | 方法 | 本次还原的靶点 | ATE-Pearson ↑ | ATE-R² ↑ | Top20 Pearson ↑ | Top20 R² ↑ |
-|---|---|---:|---:|---:|
+|---|---|---:|---:|---:|---:|
 | 训练条件平均效应 | Ascl1 | 0.7088 | 0.3811 | 0.9296 | 0.8247 |
 |  | Myod1 | 0.8210 | 0.6129 | 0.8054 | -0.3970 |
 |  | Pou5f1 | -0.1294 | -14.7669 | 0.0976 | -8.3937 |
