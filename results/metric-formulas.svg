@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-labelledby="title description">
+  <title id="title">ATE-Pearson、ATE-R²、Top20 Pearson、Top20 R² 的逐列公式</title>
+  <desc id="description">前两行对全部 2000 个基因求和，后两行对实测绝对效应最大的 20 个基因求和。Pearson 计算中心化后的相关；R² 等于一减预测误差平方和除以实测离差平方和。样例为 GSE90063 第一组 Nfkb1，SAMS-VAE 零测。</desc>
+  <style>
+    text { fill: #182d36; font-family: "Segoe UI", Arial, "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+    .label { font-size: 25px; font-weight: 600; }
+    .note { font-size: 17px; fill: #425761; }
+    .col { font-size: 17px; fill: #325866; font-weight: 600; }
+    .math { font-size: 23px; font-family: "Cambria Math", "DejaVu Sans", Arial, sans-serif; }
+    .value { font-size: 26px; font-variant-numeric: tabular-nums; }
+    .rule { stroke: #cbd9dc; stroke-width: 1; }
+    .frac { stroke: #182d36; stroke-width: 1.6; }
+  </style>
+  <rect width="960" height="510" fill="white"/>
+  <text x="28" y="39" font-size="25" font-weight="600">四项指标怎样计算</text>
+  <text x="28" y="72" class="note">P = 预测效应，Y = 实测效应。dP、dY 分别为两者减去当前所选基因的各自均值。</text>
+  <rect x="16" y="91" width="928" height="39" fill="#eef4f5"/>
+  <text x="28" y="117" class="col">结果表列名</text>
+  <text x="494" y="117" text-anchor="middle" class="col">计算式</text>
+  <text x="828" y="117" text-anchor="middle" class="col">Nfkb1 零测</text>
+  <g aria-label="ATE-Pearson ↑">
+    <text x="28" y="170" class="label">ATE-Pearson ↑</text>
+    <text x="29" y="195" class="note">G · 全部 2,000 个基因</text>
+    <text x="293" y="179" class="math">=</text>
+    <text x="494" y="162" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">G</tspan>(dP × dY)</text>
+    <path d="M345 172h298" class="frac"/>
+    <text x="494" y="197" text-anchor="middle" class="math">√(Σ<tspan baseline-shift="sub" font-size="14">G</tspan>(dP²) × Σ<tspan baseline-shift="sub" font-size="14">G</tspan>(dY²))</text>
+    <text x="828" y="179" text-anchor="middle" class="value">0.3174</text>
+    <path d="M20 212H942" class="rule"/>
+  </g>
+  <g aria-label="ATE-R² ↑">
+    <text x="28" y="252" class="label">ATE-R² ↑</text>
+    <text x="29" y="277" class="note">G · 全部 2,000 个基因</text>
+    <text x="293" y="261" class="math">=</text>
+    <text x="366" y="261" class="math">1 −</text>
+    <text x="519" y="244" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">G</tspan>((P − Y)²)</text>
+    <path d="M425 254h188" class="frac"/>
+    <text x="519" y="279" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">G</tspan>(dY²)</text>
+    <text x="828" y="261" text-anchor="middle" class="value">−0.0442</text>
+    <path d="M20 294H942" class="rule"/>
+  </g>
+  <g aria-label="Top20 Pearson ↑">
+    <text x="28" y="334" class="label">Top20 Pearson ↑</text>
+    <text x="29" y="359" class="note">T · 实测效应最强的 20 个基因</text>
+    <text x="293" y="343" class="math">=</text>
+    <text x="494" y="326" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">T</tspan>(dP × dY)</text>
+    <path d="M345 336h298" class="frac"/>
+    <text x="494" y="361" text-anchor="middle" class="math">√(Σ<tspan baseline-shift="sub" font-size="14">T</tspan>(dP²) × Σ<tspan baseline-shift="sub" font-size="14">T</tspan>(dY²))</text>
+    <text x="828" y="343" text-anchor="middle" class="value">0.5467</text>
+    <path d="M20 376H942" class="rule"/>
+  </g>
+  <g aria-label="Top20 R² ↑">
+    <text x="28" y="416" class="label">Top20 R² ↑</text>
+    <text x="29" y="441" class="note">T · 实测效应最强的 20 个基因</text>
+    <text x="293" y="425" class="math">=</text>
+    <text x="366" y="425" class="math">1 −</text>
+    <text x="519" y="408" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">T</tspan>((P − Y)²)</text>
+    <path d="M425 418h188" class="frac"/>
+    <text x="519" y="443" text-anchor="middle" class="math">Σ<tspan baseline-shift="sub" font-size="14">T</tspan>(dY²)</text>
+    <text x="828" y="425" text-anchor="middle" class="value">−0.3118</text>
+    <path d="M20 458H942" class="rule"/>
+  </g>
+  <text x="28" y="493" class="note">GSE90063 · 第一组三靶 · SAMS-VAE　｜　Top20 按实测效应的绝对值选取，计算时保留正负号。</text>
+</svg>

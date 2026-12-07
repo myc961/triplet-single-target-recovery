@@ -10,11 +10,12 @@ example = {"dataset": "GSE211862", "panel": "1", "budget": "zero", "target": "My
 methods = {"LatentAdditive", "scLAMBDA", "SetTransformer", "PartnerSubtraction"}
 
 print("GSE211862 | panel 1 | Myod1 | zero")
-print("method", *metrics, sep="\t")
+print("method", "ATE-Pearson", "ATE-R²", "Top20 Pearson", "Top20 R²", sep="\t")
 with (data / "tidy_scores.csv").open(encoding="utf-8-sig", newline="") as file:
     for row in csv.DictReader(file):
         if row["method"] in methods and all(row[k] == v for k, v in example.items()):
-            print(row["method"], *(f"{float(row[k]):.4f}" for k in metrics), sep="\t")
+            method = "双靶减搭档 (PartnerSubtraction)" if row["method"] == "PartnerSubtraction" else row["method"]
+            print(method, *(f"{float(row[k]):.4f}" for k in metrics), sep="\t")
 
 print("\nmethod", "checkpoint", "validation metric", "value", sep="\t")
 with (data / "example_history.csv").open(encoding="utf-8-sig", newline="") as file:

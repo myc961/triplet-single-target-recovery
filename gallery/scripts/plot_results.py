@@ -17,10 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DATASETS = ("GSE90063", "GSE211862")
 BUDGETS = ("zero", "few10")
 METRICS = {
-    "ate_pearson": "ATE Pearson",
-    "ate_r2": "ATE R²",
-    "top20_pearson": "Top-20 Pearson",
-    "top20_r2": "Top-20 R²",
+    "ate_pearson": "ATE-Pearson",
+    "ate_r2": "ATE-R²",
+    "top20_pearson": "Top20 Pearson",
+    "top20_r2": "Top20 R²",
 }
 MODELS = {
     "LatentAdditive": ("PerturBench LatentAdditive", "03_latentadditive"),
@@ -46,7 +46,7 @@ BUDGET_STYLE = {"zero": ("o", TEAL), "few10": ("^", AMBER)}
 
 
 def selected_baselines(scores):
-    """Fix one descriptive comparator per setting by its mean test ATE Pearson."""
+    """Fix one descriptive comparator per setting by its mean test ATE-Pearson."""
     candidates = scores[scores.method.isin(BASELINES)]
     complete = []
     for key, frame in candidates.groupby(["dataset", "budget", "method"]):
@@ -176,7 +176,7 @@ def metric_summary(fig, pairs, baselines):
     heading(fig, .050, .398, "C", "Mean recovery scores")
     txt(fig, .050, .351, "Four triplets per dataset. Each of the three targets contributes equally within its triplet.", 10.3, MUTED)
     xs = [.529, .643, .761, .882]
-    labels = [(.050, "Dataset"), (.156, "Singles"), (.229, "Matched baseline"), (.431, "Model r")]
+    labels = [(.050, "Dataset"), (.156, "Singles"), (.229, "Matched baseline"), (.431, "Model\nATE-Pearson")]
     for x, title in labels:
         txt(fig, x, .295, title, 9.7, MUTED, "semibold", "center" if x == .431 else "left")
     for x, title in zip(xs, METRICS.values()):
@@ -201,7 +201,7 @@ def metric_summary(fig, pairs, baselines):
                                      facecolor=fill, edgecolor="none", zorder=0))
             txt(fig, x, y, delta_text(delta), 10.2, hue, "semibold", "center")
     rule(fig, .050, .949, .074)
-    txt(fig, .050, .043, "Δ = model − matched baseline. Each setting uses the simple baseline with the highest mean test ATE Pearson.", 10.1, MUTED)
+    txt(fig, .050, .043, "Δ = model − matched baseline. Each setting uses the simple baseline with the highest mean test ATE-Pearson.", 10.1, MUTED)
 
 
 def draw(scores, histories, model, outdir):
@@ -215,9 +215,9 @@ def draw(scores, histories, model, outdir):
                          "svg.hashsalt": "triplet-recovery"}):
         fig = plt.figure(figsize=(12, 7.65), facecolor="white")
         txt(fig, .050, .937, display_name, 24.6, weight="bold")
-        txt(fig, .050, .883, f"Mean ATE Pearson exceeds the matched baseline in {higher} of 4 settings.", 14.0, MUTED)
+        txt(fig, .050, .883, f"Mean ATE-Pearson exceeds the matched baseline in {higher} of 4 settings.", 14.0, MUTED)
         rule(fig, .050, .949, .850)
-        heading(fig, .050, .812, "A", "ATE Pearson by target")
+        heading(fig, .050, .812, "A", "ATE-Pearson by target")
         fig.legend(handles=[
             Line2D([], [], ls="", marker="o", ms=6, color=TEAL, label="0% singles"),
             Line2D([], [], ls="", marker="^", ms=6, mfc="none", color=AMBER, label="10% singles"),
