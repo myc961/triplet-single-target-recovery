@@ -40,6 +40,7 @@ ATE 是相对匹配对照的平均表达变化。全基因 Pearson 衡量预测�
 
 | 读者想做什么 | 入口 |
 |---|---|
+| 按细胞数筛选 GSE90063 和 GSE211862 的恢复方向，查看本次使用的 24 个方向 | [下载可筛选的 Excel 表格](protocol/recovery-direction-feasibility.xlsx?raw=1)。两个数据集分别排名，三靶、搭档双靶、目标单靶、对照四组中的最少细胞数越多，排名越靠前。 |
 | 看全部方法和简单基线，在四项指标上逐一对比 | [四张表与解读](results/README.md) |
 | 看任务图、三种方法的原理和三张结果图 | [中文图解](gallery/README.md) · [五图 PDF](gallery/figures/five_figures.pdf) |
 | 单独查看 SAMS-VAE 的机制、训练损失和还原案例 | [中英文主图与两份图集](sams-vae/README.md) |
